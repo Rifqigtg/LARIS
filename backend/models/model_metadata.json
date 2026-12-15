@@ -1,0 +1,31 @@
+{
+    "project": "LARIS",
+    "model_name": "Logistic Regression",
+    "target": "main_barrier_demo",
+    "features": [
+        "province",
+        "business_sector",
+        "business_scale",
+        "employee_count",
+        "digital_skill_score_1_5",
+        "internet_quality_score_1_5",
+        "device_access_score_1_5",
+        "management_support_score_1_5",
+        "digital_awareness_score_1_5",
+        "digital_trust_score_1_5",
+        "monthly_technology_budget_idr",
+        "uses_pos",
+        "uses_qris",
+        "uses_social_media_marketing",
+        "uses_ecommerce",
+        "uses_digital_bookkeeping"
+    ],
+    "dataset_type": "synthetic_demo",
+    "selection_metric": "Macro F1 Score",
+    "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0
+    }
+}

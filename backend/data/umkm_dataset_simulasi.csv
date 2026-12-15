@@ -1,0 +1,501 @@
+﻿respondent_id,province,business_sector,business_scale,employee_count,digital_skill_score_1_5,internet_quality_score_1_5,device_access_score_1_5,management_support_score_1_5,digital_awareness_score_1_5,digital_trust_score_1_5,monthly_technology_budget_idr,uses_pos,uses_qris,uses_social_media_marketing,uses_ecommerce,uses_digital_bookkeeping,digital_readiness_score_demo,readiness_category_demo,main_barrier_demo
+SIM0001,Sumatera Utara,Perdagangan,Mikro,7,4,4,2,2,3,3,357381,1,1,0,0,0,65.0,Intermediate,Akses Perangkat
+SIM0002,Banten,Kuliner,Ultra Mikro,2,3,2,4,3,3,2,432800,0,0,1,0,1,61.0,Intermediate,Infrastruktur Internet
+SIM0003,Bali,Kuliner,Mikro,10,3,2,3,4,4,3,184956,1,0,1,0,0,64.0,Intermediate,Infrastruktur Internet
+SIM0004,Banten,Perdagangan,Mikro,4,3,3,4,4,3,4,382339,0,0,1,0,0,68.0,Intermediate,Keterampilan Digital
+SIM0005,Jawa Barat,Pertanian,Ultra Mikro,1,2,4,1,2,3,4,287500,1,1,1,1,0,52.0,Intermediate,Akses Perangkat
+SIM0006,Bali,Jasa,Ultra Mikro,4,2,3,3,3,2,3,268464,0,0,1,1,1,54.0,Intermediate,Keterampilan Digital
+SIM0007,Jawa Barat,Kerajinan,Ultra Mikro,3,3,3,3,3,3,3,152699,1,1,1,0,0,62.0,Intermediate,Keterampilan Digital
+SIM0008,Sumatera Utara,Pertanian,Ultra Mikro,3,4,3,4,2,2,2,124091,0,1,1,0,1,64.0,Intermediate,Dukungan Manajemen
+SIM0009,Bali,Jasa,Mikro,6,3,3,5,3,2,3,431920,0,1,1,1,0,65.0,Intermediate,Kesadaran Teknologi
+SIM0010,Banten,Kerajinan,Kecil,9,3,2,4,3,2,2,937349,1,1,1,0,0,58.0,Intermediate,Infrastruktur Internet
+SIM0011,Jawa Timur,Pertanian,Ultra Mikro,4,2,2,3,4,3,3,71074,1,0,1,0,0,56.0,Intermediate,Keterampilan Digital
+SIM0012,Kalimantan Timur,Pertanian,Ultra Mikro,4,2,2,2,2,5,2,318313,1,0,1,0,1,53.0,Intermediate,Keterampilan Digital
+SIM0013,DKI Jakarta,Jasa,Ultra Mikro,3,2,2,3,4,3,3,204569,1,0,0,1,1,56.0,Intermediate,Keterampilan Digital
+SIM0014,Sumatera Utara,Perdagangan,Ultra Mikro,3,2,2,5,5,3,3,523952,0,1,1,0,0,65.0,Intermediate,Keterampilan Digital
+SIM0015,DKI Jakarta,Kerajinan,Ultra Mikro,4,4,3,4,1,3,2,61386,1,0,1,0,1,64.0,Intermediate,Dukungan Manajemen
+SIM0016,Bali,Kerajinan,Kecil,8,3,3,5,4,5,3,418003,1,1,1,1,1,77.0,Advanced,Keterampilan Digital
+SIM0017,Banten,Jasa,Kecil,9,3,3,2,3,4,4,407066,0,1,1,0,0,62.0,Intermediate,Akses Perangkat
+SIM0018,Jawa Barat,Jasa,Ultra Mikro,3,2,3,1,1,5,2,67681,0,1,1,0,1,51.0,Intermediate,Akses Perangkat
+SIM0019,Jawa Barat,Jasa,Ultra Mikro,4,4,3,3,3,1,3,131516,1,1,1,0,0,61.0,Intermediate,Kesadaran Teknologi
+SIM0020,Jawa Barat,Kuliner,Ultra Mikro,2,3,2,3,3,5,5,221610,1,1,1,1,0,64.0,Intermediate,Infrastruktur Internet
+SIM0021,DKI Jakarta,Jasa,Kecil,22,5,3,2,3,3,3,577384,1,1,1,0,0,69.0,Intermediate,Akses Perangkat
+SIM0022,DI Yogyakarta,Pertanian,Mikro,5,3,3,2,4,5,1,722926,1,1,1,1,0,68.0,Intermediate,Akses Perangkat
+SIM0023,Jawa Timur,Pertanian,Ultra Mikro,4,3,5,3,4,2,3,93158,0,1,1,0,1,70.0,Intermediate,Kesadaran Teknologi
+SIM0024,DKI Jakarta,Kuliner,Ultra Mikro,3,5,4,1,3,2,2,545240,0,0,0,1,0,67.0,Intermediate,Akses Perangkat
+SIM0025,Jawa Barat,Kerajinan,Mikro,3,4,4,1,4,3,3,1319769,0,0,1,1,1,70.0,Intermediate,Akses Perangkat
+SIM0026,Bali,Kerajinan,Ultra Mikro,3,2,4,4,3,3,3,81578,1,1,1,0,0,64.0,Intermediate,Keterampilan Digital
+SIM0027,Banten,Kuliner,Mikro,3,2,3,4,3,5,4,710309,1,0,1,1,0,66.0,Intermediate,Keterampilan Digital
+SIM0028,Bali,Pertanian,Ultra Mikro,3,4,1,2,1,2,3,247545,0,1,0,0,1,47.0,Developing,Infrastruktur Internet
+SIM0029,Kalimantan Timur,Kuliner,Ultra Mikro,3,2,3,4,3,3,2,140971,0,1,0,0,1,60.0,Intermediate,Keterampilan Digital
+SIM0030,Jawa Barat,Kuliner,Ultra Mikro,1,1,2,2,1,2,4,129585,0,0,0,1,1,36.0,Developing,Keterampilan Digital
+SIM0031,Bali,Fashion,Ultra Mikro,3,3,2,2,1,2,3,309547,0,0,1,0,1,46.0,Developing,Dukungan Manajemen
+SIM0032,Banten,Jasa,Mikro,9,4,2,3,2,3,3,311328,0,1,0,1,0,60.0,Intermediate,Infrastruktur Internet
+SIM0033,Kalimantan Timur,Kuliner,Mikro,5,4,3,4,5,5,3,411742,1,1,1,0,1,82.0,Advanced,Infrastruktur Internet
+SIM0034,Jawa Tengah,Jasa,Ultra Mikro,2,1,2,3,3,5,4,75382,0,0,1,0,1,54.0,Intermediate,Keterampilan Digital
+SIM0035,Sumatera Utara,Kuliner,Mikro,3,3,5,4,5,3,4,346131,1,0,1,0,0,79.0,Advanced,Keterampilan Digital
+SIM0036,Jawa Tengah,Perdagangan,Ultra Mikro,1,4,3,3,3,2,4,37604,1,0,0,1,1,62.0,Intermediate,Kesadaran Teknologi
+SIM0037,Jawa Timur,Jasa,Ultra Mikro,3,2,5,3,2,3,1,128301,0,1,1,0,1,62.0,Intermediate,Keterampilan Digital
+SIM0038,Jawa Timur,Fashion,Mikro,3,5,2,3,5,3,4,254224,1,0,1,1,1,74.0,Intermediate,Infrastruktur Internet
+SIM0039,DKI Jakarta,Perdagangan,Kecil,28,2,4,3,4,1,2,189250,0,0,1,0,0,58.0,Intermediate,Kesadaran Teknologi
+SIM0040,Sulawesi Selatan,Perdagangan,Ultra Mikro,1,4,4,3,3,3,5,151800,0,1,0,1,0,71.0,Intermediate,Akses Perangkat
+SIM0041,Jawa Timur,Fashion,Ultra Mikro,1,3,3,2,4,3,3,96535,0,1,1,1,1,62.0,Intermediate,Akses Perangkat
+SIM0042,DI Yogyakarta,Perdagangan,Mikro,8,2,4,5,3,4,1,143619,0,0,1,0,1,70.0,Intermediate,Keterampilan Digital
+SIM0043,Kalimantan Timur,Perdagangan,Mikro,5,2,3,5,2,2,3,238835,0,1,0,1,0,57.0,Intermediate,Keterampilan Digital
+SIM0044,Jawa Timur,Jasa,Mikro,2,3,4,4,4,2,4,158348,0,0,1,0,0,69.0,Intermediate,Kesadaran Teknologi
+SIM0045,Jawa Tengah,Jasa,Ultra Mikro,4,4,3,3,3,2,3,106216,0,0,1,0,1,64.0,Intermediate,Kesadaran Teknologi
+SIM0046,Banten,Kuliner,Ultra Mikro,4,1,3,3,3,2,4,247608,0,0,0,1,0,49.0,Developing,Keterampilan Digital
+SIM0047,Kalimantan Timur,Pertanian,Mikro,3,2,1,4,3,5,3,1375475,1,1,1,0,0,60.0,Intermediate,Infrastruktur Internet
+SIM0048,DKI Jakarta,Fashion,Ultra Mikro,2,1,3,2,2,3,1,44688,0,0,0,0,0,44.0,Developing,Keterampilan Digital
+SIM0049,Jawa Timur,Kerajinan,Ultra Mikro,2,3,5,3,3,3,4,268355,0,0,1,0,0,70.0,Intermediate,Keterampilan Digital
+SIM0050,Jawa Tengah,Perdagangan,Mikro,3,5,3,3,4,3,4,59789,1,1,1,1,0,75.0,Intermediate,Infrastruktur Internet
+SIM0051,DKI Jakarta,Kuliner,Ultra Mikro,1,2,3,4,2,2,4,136321,0,1,1,0,1,54.0,Intermediate,Keterampilan Digital
+SIM0052,Sumatera Utara,Kuliner,Ultra Mikro,3,1,4,3,2,3,4,26249,0,0,1,1,0,51.0,Intermediate,Keterampilan Digital
+SIM0053,Bali,Jasa,Ultra Mikro,4,3,4,3,3,3,4,310396,1,0,1,0,0,66.0,Intermediate,Keterampilan Digital
+SIM0054,Jawa Barat,Fashion,Ultra Mikro,4,4,5,4,2,2,3,128102,1,1,0,1,0,72.0,Intermediate,Dukungan Manajemen
+SIM0055,DI Yogyakarta,Kuliner,Mikro,3,4,4,4,4,4,1,387277,1,1,1,0,1,80.0,Advanced,Keterampilan Digital
+SIM0056,DKI Jakarta,Pertanian,Mikro,10,3,3,2,4,3,2,347681,1,0,1,1,0,62.0,Intermediate,Akses Perangkat
+SIM0057,DI Yogyakarta,Fashion,Mikro,3,3,2,2,4,4,1,328355,0,1,0,1,0,61.0,Intermediate,Infrastruktur Internet
+SIM0058,Bali,Pertanian,Ultra Mikro,3,3,4,4,3,1,3,193645,1,0,1,1,1,63.0,Intermediate,Kesadaran Teknologi
+SIM0059,DI Yogyakarta,Perdagangan,Ultra Mikro,1,3,2,3,4,2,1,36699,0,1,1,0,0,56.0,Intermediate,Infrastruktur Internet
+SIM0060,DI Yogyakarta,Kerajinan,Mikro,9,2,3,3,2,3,4,1575226,1,0,1,0,0,56.0,Intermediate,Keterampilan Digital
+SIM0061,DI Yogyakarta,Kuliner,Ultra Mikro,2,4,2,4,2,2,4,166853,1,1,1,0,1,60.0,Intermediate,Infrastruktur Internet
+SIM0062,Jawa Tengah,Perdagangan,Ultra Mikro,4,1,3,3,2,4,2,117529,0,1,1,0,0,52.0,Intermediate,Keterampilan Digital
+SIM0063,Jawa Barat,Kerajinan,Ultra Mikro,4,3,3,3,3,3,4,66910,0,1,1,1,0,62.0,Intermediate,Keterampilan Digital
+SIM0064,DKI Jakarta,Jasa,Mikro,2,2,2,3,3,3,4,210909,0,1,1,0,0,53.0,Intermediate,Keterampilan Digital
+SIM0065,Kalimantan Timur,Jasa,Ultra Mikro,3,5,3,2,3,2,2,223602,0,1,1,0,0,66.0,Intermediate,Akses Perangkat
+SIM0066,Jawa Timur,Kuliner,Mikro,5,5,1,3,2,3,2,317132,0,1,1,1,1,61.0,Intermediate,Infrastruktur Internet
+SIM0067,Sumatera Utara,Perdagangan,Kecil,7,5,3,4,2,3,4,1458289,0,1,1,1,1,74.0,Intermediate,Dukungan Manajemen
+SIM0068,DI Yogyakarta,Jasa,Ultra Mikro,3,1,3,1,1,3,3,64219,1,1,0,0,0,40.0,Developing,Keterampilan Digital
+SIM0069,Kalimantan Timur,Perdagangan,Ultra Mikro,1,2,3,3,1,2,2,340948,1,1,1,0,0,48.0,Developing,Dukungan Manajemen
+SIM0070,Bali,Jasa,Mikro,4,4,3,2,4,4,1,435210,0,0,1,1,0,70.0,Intermediate,Akses Perangkat
+SIM0071,Banten,Kerajinan,Kecil,16,3,4,5,5,5,3,967215,0,1,1,1,0,84.0,Advanced,Keterampilan Digital
+SIM0072,Kalimantan Timur,Jasa,Ultra Mikro,2,3,3,3,3,2,4,220372,1,1,0,0,1,59.0,Intermediate,Kesadaran Teknologi
+SIM0073,Jawa Tengah,Jasa,Ultra Mikro,4,2,4,3,3,3,4,30140,0,0,1,0,1,59.0,Intermediate,Keterampilan Digital
+SIM0074,Sulawesi Selatan,Kerajinan,Ultra Mikro,4,2,3,2,3,4,2,310066,0,1,1,0,0,57.0,Intermediate,Keterampilan Digital
+SIM0075,Kalimantan Timur,Kerajinan,Ultra Mikro,2,3,2,3,2,2,3,1150956,0,1,1,1,1,54.0,Intermediate,Infrastruktur Internet
+SIM0076,Sumatera Utara,Pertanian,Ultra Mikro,3,4,3,4,2,3,2,234220,0,1,1,1,1,67.0,Intermediate,Dukungan Manajemen
+SIM0077,Jawa Barat,Perdagangan,Ultra Mikro,4,4,5,2,4,3,3,230055,1,0,1,1,0,75.0,Intermediate,Akses Perangkat
+SIM0078,Jawa Tengah,Kuliner,Ultra Mikro,1,2,3,4,3,2,4,575703,0,0,1,0,0,57.0,Intermediate,Keterampilan Digital
+SIM0079,Jawa Timur,Fashion,Mikro,8,4,2,3,5,4,4,291460,0,0,1,0,1,72.0,Intermediate,Infrastruktur Internet
+SIM0080,Banten,Perdagangan,Mikro,3,2,3,4,3,3,3,291815,0,1,1,0,0,60.0,Intermediate,Keterampilan Digital
+SIM0081,DKI Jakarta,Jasa,Mikro,2,3,4,4,3,3,3,1432649,1,1,1,0,1,71.0,Intermediate,Keterampilan Digital
+SIM0082,DI Yogyakarta,Fashion,Ultra Mikro,1,4,4,3,4,3,2,284433,1,0,0,0,1,74.0,Intermediate,Akses Perangkat
+SIM0083,Jawa Tengah,Kuliner,Mikro,10,2,2,3,5,5,3,270799,0,1,1,1,0,65.0,Intermediate,Keterampilan Digital
+SIM0084,Sulawesi Selatan,Pertanian,Mikro,9,3,3,4,2,4,2,600961,1,1,0,0,1,65.0,Intermediate,Dukungan Manajemen
+SIM0085,Sumatera Utara,Perdagangan,Ultra Mikro,4,3,4,5,5,1,2,533884,1,1,1,1,1,72.0,Intermediate,Kesadaran Teknologi
+SIM0086,Sumatera Utara,Kuliner,Ultra Mikro,4,2,2,5,3,4,3,140257,0,1,1,1,0,62.0,Intermediate,Keterampilan Digital
+SIM0087,Bali,Perdagangan,Mikro,10,4,3,4,2,4,4,228360,0,0,1,0,0,70.0,Intermediate,Dukungan Manajemen
+SIM0088,Sulawesi Selatan,Perdagangan,Kecil,17,4,3,3,3,4,4,2524375,0,1,1,1,1,72.0,Intermediate,Infrastruktur Internet
+SIM0089,Kalimantan Timur,Perdagangan,Kecil,25,3,1,4,5,2,3,408271,1,1,1,1,1,60.0,Intermediate,Infrastruktur Internet
+SIM0090,Kalimantan Timur,Perdagangan,Ultra Mikro,3,4,3,3,3,2,4,273812,0,1,0,1,0,64.0,Intermediate,Kesadaran Teknologi
+SIM0091,DKI Jakarta,Pertanian,Ultra Mikro,3,4,3,3,4,1,1,307635,1,0,1,0,0,64.0,Intermediate,Kesadaran Teknologi
+SIM0092,Jawa Timur,Jasa,Ultra Mikro,3,2,3,1,3,4,1,95881,1,0,0,1,1,54.0,Intermediate,Akses Perangkat
+SIM0093,Banten,Pertanian,Ultra Mikro,1,1,2,4,1,2,2,309791,0,1,1,0,1,42.0,Developing,Keterampilan Digital
+SIM0094,Jawa Barat,Kuliner,Ultra Mikro,3,4,2,2,3,1,3,352911,0,1,1,1,0,54.0,Intermediate,Kesadaran Teknologi
+SIM0095,Sumatera Utara,Perdagangan,Kecil,9,4,5,4,4,5,3,385267,1,1,1,0,0,87.0,Advanced,Keterampilan Digital
+SIM0096,Bali,Kerajinan,Mikro,2,4,3,3,4,2,3,1673392,1,1,0,0,0,69.0,Intermediate,Kesadaran Teknologi
+SIM0097,Kalimantan Timur,Pertanian,Ultra Mikro,1,4,3,3,2,4,4,350695,0,0,1,0,1,67.0,Intermediate,Dukungan Manajemen
+SIM0098,Bali,Kerajinan,Mikro,9,3,3,5,5,1,3,317514,1,1,1,1,0,68.0,Intermediate,Kesadaran Teknologi
+SIM0099,DI Yogyakarta,Kuliner,Kecil,25,3,3,2,5,4,3,1155954,0,1,1,1,1,70.0,Intermediate,Akses Perangkat
+SIM0100,DI Yogyakarta,Pertanian,Mikro,3,3,4,3,4,3,5,103327,0,1,1,1,0,69.0,Intermediate,Keterampilan Digital
+SIM0101,Bali,Perdagangan,Ultra Mikro,2,3,3,4,3,2,4,340074,0,1,0,1,1,62.0,Intermediate,Kesadaran Teknologi
+SIM0102,DKI Jakarta,Kerajinan,Ultra Mikro,2,3,3,1,2,4,2,217178,0,1,1,1,0,56.0,Intermediate,Akses Perangkat
+SIM0103,Sumatera Utara,Jasa,Kecil,12,3,4,3,3,5,3,4591288,0,1,1,0,0,74.0,Intermediate,Keterampilan Digital
+SIM0104,Banten,Kuliner,Ultra Mikro,2,4,3,2,1,1,1,177653,1,0,0,0,1,52.0,Intermediate,Dukungan Manajemen
+SIM0105,Jawa Barat,Kerajinan,Kecil,25,5,3,4,3,4,4,381707,1,1,1,1,1,78.0,Advanced,Infrastruktur Internet
+SIM0106,Jawa Timur,Kerajinan,Mikro,3,2,3,2,4,2,4,140760,0,1,1,1,0,54.0,Intermediate,Keterampilan Digital
+SIM0107,Bali,Perdagangan,Ultra Mikro,4,5,3,3,3,4,1,42367,0,0,1,0,0,73.0,Intermediate,Infrastruktur Internet
+SIM0108,Kalimantan Timur,Kuliner,Mikro,10,3,3,3,4,4,3,65659,0,1,1,0,0,68.0,Intermediate,Keterampilan Digital
+SIM0109,Bali,Fashion,Ultra Mikro,1,1,2,5,3,4,3,149646,0,0,1,0,1,57.0,Intermediate,Keterampilan Digital
+SIM0110,Kalimantan Timur,Jasa,Ultra Mikro,1,2,2,3,1,2,2,301711,0,1,0,1,0,44.0,Developing,Dukungan Manajemen
+SIM0111,Jawa Tengah,Kerajinan,Ultra Mikro,4,2,3,4,1,3,3,213887,1,0,1,1,0,54.0,Intermediate,Dukungan Manajemen
+SIM0112,Banten,Perdagangan,Ultra Mikro,4,4,3,4,2,3,1,24947,1,1,1,1,0,65.0,Intermediate,Dukungan Manajemen
+SIM0113,Kalimantan Timur,Fashion,Mikro,3,4,3,4,5,2,3,896408,0,1,1,1,1,73.0,Intermediate,Kesadaran Teknologi
+SIM0114,Bali,Perdagangan,Kecil,24,3,3,3,3,3,2,1116493,1,0,1,1,1,64.0,Intermediate,Keterampilan Digital
+SIM0115,Jawa Tengah,Kuliner,Mikro,3,3,4,1,5,4,4,136502,0,0,1,0,0,69.0,Intermediate,Akses Perangkat
+SIM0116,Kalimantan Timur,Pertanian,Ultra Mikro,3,3,3,2,3,1,4,49331,0,0,1,0,0,53.0,Intermediate,Kesadaran Teknologi
+SIM0117,Bali,Fashion,Ultra Mikro,4,2,3,1,3,1,4,180393,0,0,0,0,0,45.0,Developing,Akses Perangkat
+SIM0118,Kalimantan Timur,Kuliner,Ultra Mikro,1,3,3,2,3,1,3,233285,0,1,0,0,0,53.0,Intermediate,Kesadaran Teknologi
+SIM0119,Bali,Fashion,Ultra Mikro,4,2,4,2,3,2,3,145347,0,1,0,1,0,55.0,Intermediate,Keterampilan Digital
+SIM0120,Jawa Barat,Kerajinan,Kecil,23,2,3,3,5,1,3,295858,0,0,0,0,0,57.0,Intermediate,Kesadaran Teknologi
+SIM0121,Jawa Tengah,Fashion,Mikro,4,3,2,1,4,3,2,400823,0,1,1,1,1,55.0,Intermediate,Akses Perangkat
+SIM0122,Bali,Kerajinan,Ultra Mikro,1,5,4,3,2,2,3,167714,0,1,1,0,1,70.0,Intermediate,Dukungan Manajemen
+SIM0123,Jawa Barat,Kerajinan,Ultra Mikro,1,2,3,3,4,3,2,278446,0,1,0,1,1,60.0,Intermediate,Keterampilan Digital
+SIM0124,Bali,Kerajinan,Kecil,22,3,2,5,4,5,5,319792,1,1,1,0,1,73.0,Intermediate,Infrastruktur Internet
+SIM0125,DKI Jakarta,Pertanian,Ultra Mikro,2,4,2,5,2,3,2,637222,0,0,1,0,0,66.0,Intermediate,Infrastruktur Internet
+SIM0126,Jawa Timur,Jasa,Ultra Mikro,3,3,1,2,3,4,4,45541,1,1,1,1,0,52.0,Intermediate,Infrastruktur Internet
+SIM0127,DKI Jakarta,Kuliner,Mikro,8,3,3,3,3,3,3,283923,1,0,1,0,0,62.0,Intermediate,Keterampilan Digital
+SIM0128,Jawa Timur,Fashion,Mikro,8,1,1,4,3,3,3,616296,0,0,0,0,0,47.0,Developing,Keterampilan Digital
+SIM0129,Sulawesi Selatan,Kerajinan,Mikro,8,4,4,5,2,3,4,379241,1,1,1,1,0,74.0,Intermediate,Dukungan Manajemen
+SIM0130,Jawa Tengah,Perdagangan,Mikro,5,2,2,4,4,2,2,70956,0,0,1,1,1,56.0,Intermediate,Keterampilan Digital
+SIM0131,DKI Jakarta,Perdagangan,Ultra Mikro,3,3,2,3,4,3,2,274991,0,1,0,0,1,61.0,Intermediate,Infrastruktur Internet
+SIM0132,Bali,Kuliner,Kecil,9,3,3,4,3,3,2,311271,0,1,1,1,1,65.0,Intermediate,Keterampilan Digital
+SIM0133,Bali,Pertanian,Ultra Mikro,2,3,1,3,2,3,1,251270,1,0,1,1,1,51.0,Intermediate,Infrastruktur Internet
+SIM0134,Jawa Barat,Pertanian,Ultra Mikro,1,3,3,2,2,4,4,146675,0,0,1,0,0,59.0,Intermediate,Akses Perangkat
+SIM0135,Banten,Jasa,Kecil,9,4,1,5,1,3,4,565898,0,1,1,0,0,59.0,Intermediate,Infrastruktur Internet
+SIM0136,Bali,Fashion,Ultra Mikro,3,2,2,4,4,1,3,81589,0,1,0,0,0,53.0,Intermediate,Kesadaran Teknologi
+SIM0137,Kalimantan Timur,Kuliner,Mikro,6,3,2,1,3,1,2,175030,1,0,0,0,0,46.0,Developing,Akses Perangkat
+SIM0138,Sumatera Utara,Kuliner,Mikro,9,2,4,2,3,3,3,216990,1,1,1,1,1,58.0,Intermediate,Keterampilan Digital
+SIM0139,Sumatera Utara,Kuliner,Ultra Mikro,3,3,3,3,4,1,4,35791,1,1,1,0,0,57.0,Intermediate,Kesadaran Teknologi
+SIM0140,Bali,Jasa,Mikro,5,2,3,4,3,2,2,495132,0,1,1,0,1,57.0,Intermediate,Keterampilan Digital
+SIM0141,Kalimantan Timur,Kuliner,Mikro,4,5,3,3,4,3,2,889257,1,1,1,1,0,75.0,Intermediate,Infrastruktur Internet
+SIM0142,Jawa Barat,Kerajinan,Ultra Mikro,4,3,5,3,3,2,4,238299,0,0,1,0,0,67.0,Intermediate,Kesadaran Teknologi
+SIM0143,Sulawesi Selatan,Perdagangan,Ultra Mikro,2,3,3,4,2,3,3,178260,1,0,1,0,1,62.0,Intermediate,Dukungan Manajemen
+SIM0144,DI Yogyakarta,Jasa,Ultra Mikro,2,5,2,2,2,3,3,176628,1,1,1,1,1,62.0,Intermediate,Infrastruktur Internet
+SIM0145,Sulawesi Selatan,Kuliner,Ultra Mikro,2,2,1,2,2,1,5,202458,0,0,1,0,1,37.0,Developing,Infrastruktur Internet
+SIM0146,Jawa Tengah,Fashion,Ultra Mikro,4,2,2,1,3,3,2,158327,0,1,1,1,1,47.0,Developing,Akses Perangkat
+SIM0147,Kalimantan Timur,Kuliner,Mikro,7,4,3,3,3,4,3,599303,0,1,1,0,1,70.0,Intermediate,Infrastruktur Internet
+SIM0148,Sulawesi Selatan,Kuliner,Ultra Mikro,4,4,3,1,2,3,3,108050,0,0,1,1,0,58.0,Intermediate,Akses Perangkat
+SIM0149,Jawa Tengah,Jasa,Ultra Mikro,2,3,3,3,3,3,4,253752,0,1,1,0,1,62.0,Intermediate,Keterampilan Digital
+SIM0150,Jawa Timur,Fashion,Mikro,5,4,4,4,5,3,3,191177,1,1,1,0,0,80.0,Advanced,Kesadaran Teknologi
+SIM0151,Jawa Barat,Fashion,Kecil,28,4,2,3,2,4,3,807654,1,0,1,0,0,63.0,Intermediate,Infrastruktur Internet
+SIM0152,Jawa Timur,Fashion,Ultra Mikro,1,2,4,2,2,2,4,270151,0,1,1,0,0,52.0,Intermediate,Keterampilan Digital
+SIM0153,Sumatera Utara,Pertanian,Ultra Mikro,3,3,2,3,3,3,4,263657,0,1,1,1,0,58.0,Intermediate,Infrastruktur Internet
+SIM0154,Jawa Timur,Kerajinan,Mikro,8,3,3,5,4,4,2,162866,1,1,1,1,0,74.0,Intermediate,Keterampilan Digital
+SIM0155,Banten,Kuliner,Ultra Mikro,3,3,3,4,4,2,3,230988,1,1,1,0,0,65.0,Intermediate,Kesadaran Teknologi
+SIM0156,Bali,Fashion,Mikro,2,3,3,3,3,2,3,195891,0,0,0,1,0,59.0,Intermediate,Kesadaran Teknologi
+SIM0157,DI Yogyakarta,Perdagangan,Mikro,8,4,2,2,5,2,2,351062,0,1,1,0,0,63.0,Intermediate,Infrastruktur Internet
+SIM0158,Bali,Perdagangan,Ultra Mikro,3,3,2,1,2,3,4,71021,0,0,1,0,0,49.0,Developing,Akses Perangkat
+SIM0159,Banten,Pertanian,Ultra Mikro,2,3,1,2,3,3,3,306046,1,0,1,0,1,51.0,Intermediate,Infrastruktur Internet
+SIM0160,DKI Jakarta,Jasa,Ultra Mikro,1,4,3,1,2,5,2,33279,0,1,0,1,0,62.0,Intermediate,Akses Perangkat
+SIM0161,Jawa Timur,Pertanian,Mikro,9,4,1,4,4,4,3,919840,1,0,0,1,1,68.0,Intermediate,Infrastruktur Internet
+SIM0162,Jawa Barat,Perdagangan,Mikro,2,1,3,4,3,5,3,1017463,1,0,1,1,0,61.0,Intermediate,Keterampilan Digital
+SIM0163,Jawa Tengah,Kerajinan,Mikro,8,4,5,3,4,4,4,365628,1,1,1,0,1,81.0,Advanced,Akses Perangkat
+SIM0164,Banten,Kuliner,Mikro,8,2,3,3,3,3,5,706176,0,1,1,0,0,57.0,Intermediate,Keterampilan Digital
+SIM0165,Kalimantan Timur,Pertanian,Mikro,3,3,2,5,4,4,4,351582,0,0,1,0,1,70.0,Intermediate,Infrastruktur Internet
+SIM0166,Bali,Jasa,Kecil,13,5,2,3,4,5,4,1786051,0,1,0,1,1,79.0,Advanced,Infrastruktur Internet
+SIM0167,Kalimantan Timur,Fashion,Ultra Mikro,1,1,4,2,3,3,3,306285,0,1,0,0,0,53.0,Intermediate,Keterampilan Digital
+SIM0168,DI Yogyakarta,Jasa,Ultra Mikro,3,3,1,4,1,3,2,64352,1,1,1,0,0,51.0,Intermediate,Infrastruktur Internet
+SIM0169,Bali,Pertanian,Mikro,4,2,1,4,3,1,2,176164,0,1,0,0,0,46.0,Developing,Infrastruktur Internet
+SIM0170,Kalimantan Timur,Kuliner,Ultra Mikro,3,3,1,1,3,4,3,176442,1,1,0,0,1,51.0,Intermediate,Infrastruktur Internet
+SIM0171,Sulawesi Selatan,Jasa,Ultra Mikro,1,3,3,2,2,3,4,146709,0,1,1,1,0,56.0,Intermediate,Akses Perangkat
+SIM0172,Jawa Tengah,Kuliner,Ultra Mikro,2,2,4,4,2,2,4,83946,0,0,1,1,1,58.0,Intermediate,Keterampilan Digital
+SIM0173,Sulawesi Selatan,Pertanian,Ultra Mikro,2,3,2,2,2,2,4,276387,0,0,1,0,0,49.0,Developing,Infrastruktur Internet
+SIM0174,Banten,Kerajinan,Mikro,9,1,3,4,3,5,2,431038,1,1,1,0,0,61.0,Intermediate,Keterampilan Digital
+SIM0175,Banten,Fashion,Ultra Mikro,1,3,4,2,4,2,4,954089,0,0,1,0,1,63.0,Intermediate,Akses Perangkat
+SIM0176,DI Yogyakarta,Perdagangan,Ultra Mikro,2,3,4,4,4,3,4,127299,1,1,1,0,1,72.0,Intermediate,Keterampilan Digital
+SIM0177,Sulawesi Selatan,Fashion,Mikro,6,4,1,3,5,3,1,1646955,1,1,1,1,1,67.0,Intermediate,Infrastruktur Internet
+SIM0178,Bali,Jasa,Ultra Mikro,2,3,3,3,4,2,1,266079,0,0,1,0,0,62.0,Intermediate,Kesadaran Teknologi
+SIM0179,Jawa Barat,Perdagangan,Ultra Mikro,1,5,1,3,1,3,3,30698,0,1,1,1,0,56.0,Intermediate,Infrastruktur Internet
+SIM0180,Sulawesi Selatan,Pertanian,Kecil,25,4,4,5,4,2,3,1036761,1,1,1,1,0,77.0,Advanced,Kesadaran Teknologi
+SIM0181,Banten,Pertanian,Mikro,8,2,2,5,5,2,4,337875,0,0,1,0,0,62.0,Intermediate,Keterampilan Digital
+SIM0182,DI Yogyakarta,Kerajinan,Mikro,9,2,5,4,4,2,2,975111,1,1,1,1,0,68.0,Intermediate,Keterampilan Digital
+SIM0183,Jawa Tengah,Kuliner,Ultra Mikro,3,2,2,3,4,1,1,314574,0,0,1,0,0,50.0,Developing,Kesadaran Teknologi
+SIM0184,Jawa Barat,Pertanian,Mikro,6,5,2,3,5,3,2,319941,0,1,1,1,0,74.0,Intermediate,Infrastruktur Internet
+SIM0185,Sulawesi Selatan,Fashion,Ultra Mikro,1,4,4,3,3,3,2,260644,1,0,1,1,0,71.0,Intermediate,Akses Perangkat
+SIM0186,Jawa Tengah,Kerajinan,Ultra Mikro,1,3,5,2,1,4,2,160080,0,1,1,1,0,64.0,Intermediate,Dukungan Manajemen
+SIM0187,Jawa Barat,Kuliner,Ultra Mikro,2,1,3,3,2,2,3,96317,0,1,1,0,1,46.0,Developing,Keterampilan Digital
+SIM0188,DKI Jakarta,Jasa,Mikro,6,4,1,4,5,3,4,208544,1,1,1,1,1,68.0,Intermediate,Infrastruktur Internet
+SIM0189,DKI Jakarta,Perdagangan,Mikro,2,3,3,5,4,4,3,496125,0,1,1,1,0,74.0,Intermediate,Keterampilan Digital
+SIM0190,Sumatera Utara,Kuliner,Mikro,6,4,1,4,3,3,4,341186,1,0,1,1,1,62.0,Intermediate,Infrastruktur Internet
+SIM0191,DI Yogyakarta,Kuliner,Ultra Mikro,1,4,1,3,2,2,2,142110,0,1,0,0,0,53.0,Intermediate,Infrastruktur Internet
+SIM0192,Kalimantan Timur,Kuliner,Mikro,7,3,2,3,5,5,2,608078,1,1,1,0,1,70.0,Intermediate,Infrastruktur Internet
+SIM0193,Sulawesi Selatan,Pertanian,Ultra Mikro,1,2,3,3,1,3,4,62438,0,1,1,1,0,51.0,Intermediate,Dukungan Manajemen
+SIM0194,Banten,Kerajinan,Mikro,10,4,2,3,1,5,4,670592,0,0,1,0,1,63.0,Intermediate,Dukungan Manajemen
+SIM0195,Bali,Kerajinan,Ultra Mikro,1,3,2,5,2,3,4,221419,0,1,1,1,0,61.0,Intermediate,Infrastruktur Internet
+SIM0196,Jawa Tengah,Pertanian,Mikro,4,2,2,5,4,4,3,573028,1,1,1,1,0,65.0,Intermediate,Keterampilan Digital
+SIM0197,DI Yogyakarta,Kerajinan,Ultra Mikro,4,1,3,2,2,2,3,106187,1,1,1,0,0,43.0,Developing,Keterampilan Digital
+SIM0198,Sulawesi Selatan,Perdagangan,Ultra Mikro,3,3,4,2,3,3,5,758878,0,0,1,0,1,63.0,Intermediate,Akses Perangkat
+SIM0199,Jawa Timur,Kuliner,Ultra Mikro,1,3,3,4,3,3,4,258930,0,1,1,1,0,65.0,Intermediate,Keterampilan Digital
+SIM0200,Sumatera Utara,Perdagangan,Ultra Mikro,3,3,4,4,3,2,5,155000,1,0,1,0,0,66.0,Intermediate,Kesadaran Teknologi
+SIM0201,DI Yogyakarta,Kuliner,Ultra Mikro,2,2,4,5,3,3,1,94654,1,1,1,0,1,67.0,Intermediate,Keterampilan Digital
+SIM0202,DI Yogyakarta,Kuliner,Ultra Mikro,4,3,3,4,4,4,3,207476,0,1,0,1,1,71.0,Intermediate,Keterampilan Digital
+SIM0203,Jawa Tengah,Fashion,Ultra Mikro,2,2,2,2,2,4,3,81614,1,1,1,1,0,50.0,Developing,Keterampilan Digital
+SIM0204,Bali,Fashion,Ultra Mikro,3,4,3,2,3,2,5,162609,0,1,1,0,1,61.0,Intermediate,Akses Perangkat
+SIM0205,Banten,Perdagangan,Ultra Mikro,4,3,2,2,2,4,4,203100,0,0,1,0,1,55.0,Intermediate,Infrastruktur Internet
+SIM0206,Banten,Fashion,Mikro,9,1,1,5,3,2,5,996623,0,1,0,0,0,47.0,Developing,Keterampilan Digital
+SIM0207,Kalimantan Timur,Kerajinan,Mikro,8,2,4,3,1,1,2,554032,1,1,0,0,0,49.0,Developing,Dukungan Manajemen
+SIM0208,Jawa Timur,Jasa,Ultra Mikro,4,3,1,4,2,5,3,370438,0,1,0,0,0,60.0,Intermediate,Infrastruktur Internet
+SIM0209,Sumatera Utara,Perdagangan,Kecil,9,3,2,5,3,5,3,897555,0,1,1,1,1,70.0,Intermediate,Infrastruktur Internet
+SIM0210,Banten,Jasa,Mikro,4,4,5,3,5,3,2,137579,0,1,1,0,0,81.0,Advanced,Akses Perangkat
+SIM0211,Kalimantan Timur,Jasa,Mikro,2,3,1,5,3,4,5,273048,0,0,1,1,0,63.0,Intermediate,Infrastruktur Internet
+SIM0212,DKI Jakarta,Jasa,Kecil,18,2,2,5,4,2,3,737181,0,1,0,0,0,59.0,Intermediate,Keterampilan Digital
+SIM0213,DI Yogyakarta,Perdagangan,Ultra Mikro,3,4,3,3,3,2,3,445861,0,1,1,1,1,64.0,Intermediate,Kesadaran Teknologi
+SIM0214,Jawa Tengah,Jasa,Ultra Mikro,1,4,4,4,2,2,3,113443,0,1,0,1,1,68.0,Intermediate,Dukungan Manajemen
+SIM0215,Sulawesi Selatan,Fashion,Mikro,7,3,3,4,4,4,5,184193,0,1,1,0,0,71.0,Intermediate,Keterampilan Digital
+SIM0216,DKI Jakarta,Jasa,Ultra Mikro,1,1,2,4,2,2,3,107159,0,1,0,0,1,45.0,Developing,Keterampilan Digital
+SIM0217,DI Yogyakarta,Jasa,Mikro,2,4,2,5,2,5,2,1813187,0,1,1,0,1,74.0,Intermediate,Infrastruktur Internet
+SIM0218,Jawa Tengah,Perdagangan,Ultra Mikro,1,4,3,2,2,3,4,592902,0,1,1,1,1,61.0,Intermediate,Akses Perangkat
+SIM0219,DI Yogyakarta,Fashion,Mikro,3,3,4,4,4,4,3,503990,0,1,0,1,1,75.0,Intermediate,Keterampilan Digital
+SIM0220,DKI Jakarta,Jasa,Ultra Mikro,1,2,4,4,3,5,3,1840246,1,1,1,1,0,72.0,Intermediate,Keterampilan Digital
+SIM0221,Jawa Barat,Fashion,Mikro,3,3,2,4,3,3,2,3070683,0,1,1,1,0,63.0,Intermediate,Infrastruktur Internet
+SIM0222,Banten,Perdagangan,Ultra Mikro,2,2,3,2,2,2,2,381309,0,0,0,0,0,48.0,Developing,Keterampilan Digital
+SIM0223,Sumatera Utara,Kerajinan,Ultra Mikro,4,3,2,2,2,3,4,54483,0,1,1,1,1,52.0,Intermediate,Infrastruktur Internet
+SIM0224,DI Yogyakarta,Perdagangan,Mikro,3,2,3,5,2,3,4,259207,0,1,1,1,1,60.0,Intermediate,Keterampilan Digital
+SIM0225,Jawa Tengah,Kuliner,Ultra Mikro,1,4,2,3,3,3,2,367170,1,0,1,0,0,63.0,Intermediate,Infrastruktur Internet
+SIM0226,Sulawesi Selatan,Pertanian,Mikro,10,2,1,4,3,2,3,592714,1,1,1,1,0,49.0,Developing,Infrastruktur Internet
+SIM0227,DI Yogyakarta,Pertanian,Mikro,9,4,4,2,4,2,3,445341,0,0,0,0,0,68.0,Intermediate,Akses Perangkat
+SIM0228,Jawa Barat,Kerajinan,Mikro,5,3,2,4,3,4,2,1349765,1,1,0,1,0,66.0,Intermediate,Infrastruktur Internet
+SIM0229,Jawa Barat,Fashion,Mikro,5,1,3,3,2,4,3,314273,1,1,1,1,0,52.0,Intermediate,Keterampilan Digital
+SIM0230,Jawa Timur,Kerajinan,Mikro,5,5,4,3,5,2,4,122136,1,1,1,0,1,79.0,Advanced,Kesadaran Teknologi
+SIM0231,DKI Jakarta,Perdagangan,Kecil,18,4,3,3,3,3,4,3795927,0,1,0,0,0,69.0,Intermediate,Infrastruktur Internet
+SIM0232,DKI Jakarta,Jasa,Mikro,3,3,2,4,3,3,4,722534,1,0,0,1,1,61.0,Intermediate,Infrastruktur Internet
+SIM0233,DKI Jakarta,Perdagangan,Mikro,9,4,3,4,3,3,3,367762,0,1,1,1,0,70.0,Intermediate,Infrastruktur Internet
+SIM0234,Sulawesi Selatan,Pertanian,Ultra Mikro,1,2,1,3,4,4,4,50281,0,1,1,0,1,55.0,Intermediate,Infrastruktur Internet
+SIM0235,Sulawesi Selatan,Pertanian,Kecil,15,3,3,1,3,3,2,832750,1,0,1,1,1,56.0,Intermediate,Akses Perangkat
+SIM0236,Jawa Barat,Pertanian,Mikro,5,3,3,4,3,2,2,227042,1,1,0,0,0,62.0,Intermediate,Kesadaran Teknologi
+SIM0237,Bali,Jasa,Ultra Mikro,1,5,2,3,3,3,2,47126,1,1,0,1,0,66.0,Intermediate,Infrastruktur Internet
+SIM0238,Jawa Tengah,Jasa,Ultra Mikro,3,2,3,1,2,3,4,92001,0,0,1,0,0,48.0,Developing,Akses Perangkat
+SIM0239,Jawa Tengah,Perdagangan,Mikro,9,3,1,1,3,3,2,381713,0,0,1,0,1,48.0,Developing,Infrastruktur Internet
+SIM0240,Sulawesi Selatan,Fashion,Mikro,7,2,5,4,4,4,5,682833,0,0,0,0,0,74.0,Intermediate,Keterampilan Digital
+SIM0241,Bali,Kuliner,Mikro,9,3,5,5,3,3,3,877476,1,0,1,1,1,76.0,Advanced,Keterampilan Digital
+SIM0242,Sumatera Utara,Kerajinan,Ultra Mikro,2,5,4,4,2,3,2,135643,1,0,1,1,1,76.0,Advanced,Dukungan Manajemen
+SIM0243,Jawa Barat,Perdagangan,Kecil,9,2,4,4,2,3,4,1132962,0,0,1,0,0,63.0,Intermediate,Keterampilan Digital
+SIM0244,Banten,Kerajinan,Kecil,17,4,4,5,4,4,4,902047,0,1,1,1,1,83.0,Advanced,Keterampilan Digital
+SIM0245,Jawa Tengah,Kerajinan,Mikro,5,4,4,3,4,3,4,602398,0,1,1,0,1,74.0,Intermediate,Akses Perangkat
+SIM0246,Banten,Kuliner,Ultra Mikro,4,3,2,2,4,3,3,232621,1,0,1,0,1,58.0,Intermediate,Infrastruktur Internet
+SIM0247,Jawa Barat,Fashion,Ultra Mikro,3,4,3,2,1,3,5,140167,1,1,1,0,0,58.0,Intermediate,Dukungan Manajemen
+SIM0248,Jawa Timur,Kuliner,Ultra Mikro,2,2,3,3,3,3,3,96833,1,0,1,0,0,57.0,Intermediate,Keterampilan Digital
+SIM0249,Jawa Tengah,Jasa,Mikro,2,4,3,3,4,4,2,643180,0,1,1,1,0,73.0,Intermediate,Infrastruktur Internet
+SIM0250,Jawa Tengah,Kerajinan,Ultra Mikro,2,3,4,4,4,3,3,100038,1,0,0,0,1,72.0,Intermediate,Keterampilan Digital
+SIM0251,Jawa Barat,Kuliner,Ultra Mikro,2,3,3,5,2,3,2,105071,0,1,1,1,1,65.0,Intermediate,Dukungan Manajemen
+SIM0252,Jawa Tengah,Jasa,Ultra Mikro,3,2,1,4,4,5,2,522581,1,1,1,1,0,61.0,Intermediate,Infrastruktur Internet
+SIM0253,Jawa Tengah,Fashion,Ultra Mikro,2,2,3,1,4,4,2,215036,1,0,1,0,0,57.0,Intermediate,Akses Perangkat
+SIM0254,Bali,Jasa,Kecil,23,4,2,5,4,4,4,432684,0,1,1,1,0,75.0,Intermediate,Infrastruktur Internet
+SIM0255,Jawa Tengah,Perdagangan,Kecil,20,5,3,3,3,2,4,532616,0,1,1,0,0,69.0,Intermediate,Kesadaran Teknologi
+SIM0256,DI Yogyakarta,Kerajinan,Ultra Mikro,1,3,3,5,2,3,3,224572,1,1,1,1,0,65.0,Intermediate,Dukungan Manajemen
+SIM0257,Jawa Tengah,Fashion,Ultra Mikro,2,3,4,4,1,1,5,70420,1,0,1,1,0,57.0,Intermediate,Dukungan Manajemen
+SIM0258,Sumatera Utara,Fashion,Kecil,20,3,3,2,4,5,4,1295851,0,0,1,0,0,70.0,Intermediate,Akses Perangkat
+SIM0259,Kalimantan Timur,Perdagangan,Mikro,8,2,3,3,3,2,4,300829,1,0,0,0,0,54.0,Intermediate,Keterampilan Digital
+SIM0260,Sulawesi Selatan,Perdagangan,Ultra Mikro,2,3,2,2,4,3,3,203757,0,0,0,0,1,58.0,Intermediate,Infrastruktur Internet
+SIM0261,Sumatera Utara,Kuliner,Ultra Mikro,3,3,3,2,4,5,3,172266,0,1,1,0,1,68.0,Intermediate,Akses Perangkat
+SIM0262,Sulawesi Selatan,Perdagangan,Kecil,13,2,4,5,3,2,4,407770,0,1,1,1,0,64.0,Intermediate,Keterampilan Digital
+SIM0263,DI Yogyakarta,Kuliner,Mikro,2,3,2,4,2,3,4,461592,1,1,1,1,0,58.0,Intermediate,Infrastruktur Internet
+SIM0264,Sulawesi Selatan,Fashion,Mikro,5,3,2,4,4,4,2,175405,0,1,1,1,1,67.0,Intermediate,Infrastruktur Internet
+SIM0265,Jawa Barat,Perdagangan,Ultra Mikro,4,2,3,3,5,2,3,561844,0,0,1,0,1,60.0,Intermediate,Keterampilan Digital
+SIM0266,Sumatera Utara,Kuliner,Mikro,10,4,3,3,3,3,3,795187,0,1,1,1,1,67.0,Intermediate,Infrastruktur Internet
+SIM0267,Bali,Kerajinan,Mikro,8,3,4,3,3,3,5,284860,0,0,1,1,1,66.0,Intermediate,Keterampilan Digital
+SIM0268,DI Yogyakarta,Perdagangan,Mikro,6,3,3,2,2,5,3,194888,0,1,0,1,0,62.0,Intermediate,Akses Perangkat
+SIM0269,Banten,Fashion,Mikro,4,3,5,4,1,3,5,724395,1,1,1,0,1,67.0,Intermediate,Dukungan Manajemen
+SIM0270,DKI Jakarta,Kerajinan,Ultra Mikro,4,2,3,3,3,1,4,63132,1,0,0,0,1,51.0,Intermediate,Kesadaran Teknologi
+SIM0271,Jawa Barat,Perdagangan,Ultra Mikro,3,2,3,2,2,3,2,210163,0,1,1,1,1,51.0,Intermediate,Keterampilan Digital
+SIM0272,Sumatera Utara,Pertanian,Ultra Mikro,1,3,2,3,3,2,2,52532,0,1,1,0,0,55.0,Intermediate,Infrastruktur Internet
+SIM0273,Sumatera Utara,Fashion,Kecil,18,4,4,2,3,2,5,203638,1,0,1,0,1,65.0,Intermediate,Akses Perangkat
+SIM0274,Kalimantan Timur,Kuliner,Ultra Mikro,3,1,3,3,2,3,3,210758,1,0,1,1,0,49.0,Developing,Keterampilan Digital
+SIM0275,Jawa Tengah,Fashion,Mikro,10,2,2,4,4,4,3,428017,0,0,1,1,0,62.0,Intermediate,Keterampilan Digital
+SIM0276,Jawa Timur,Fashion,Ultra Mikro,3,3,4,4,3,4,1,155692,1,0,1,1,1,72.0,Intermediate,Keterampilan Digital
+SIM0277,Bali,Jasa,Ultra Mikro,1,2,4,2,2,4,4,246124,0,1,0,0,0,58.0,Intermediate,Keterampilan Digital
+SIM0278,Sumatera Utara,Perdagangan,Mikro,3,2,3,4,5,3,3,465175,0,1,1,1,0,66.0,Intermediate,Keterampilan Digital
+SIM0279,Jawa Barat,Jasa,Mikro,2,3,2,4,4,2,3,158373,0,0,1,1,1,61.0,Intermediate,Infrastruktur Internet
+SIM0280,DI Yogyakarta,Kuliner,Mikro,8,2,3,4,4,5,4,283219,1,1,1,1,0,69.0,Intermediate,Keterampilan Digital
+SIM0281,Bali,Jasa,Mikro,2,3,3,5,4,3,3,423498,1,1,0,1,0,71.0,Intermediate,Keterampilan Digital
+SIM0282,Jawa Barat,Perdagangan,Mikro,10,3,3,2,3,4,4,202874,0,0,1,1,0,62.0,Intermediate,Akses Perangkat
+SIM0283,Banten,Kuliner,Ultra Mikro,1,1,2,3,3,2,3,170896,0,1,1,0,0,45.0,Developing,Keterampilan Digital
+SIM0284,Jawa Timur,Kerajinan,Ultra Mikro,2,2,4,4,3,3,3,381096,1,1,1,1,0,64.0,Intermediate,Keterampilan Digital
+SIM0285,Jawa Tengah,Pertanian,Mikro,2,3,3,3,5,2,2,44812,1,0,1,0,0,63.0,Intermediate,Kesadaran Teknologi
+SIM0286,Kalimantan Timur,Perdagangan,Kecil,21,5,3,3,2,3,4,4507399,1,1,1,1,0,71.0,Intermediate,Dukungan Manajemen
+SIM0287,Jawa Tengah,Jasa,Mikro,10,3,4,4,3,5,3,673741,1,1,1,0,1,75.0,Intermediate,Keterampilan Digital
+SIM0288,Jawa Timur,Kuliner,Ultra Mikro,1,3,2,2,4,4,2,90503,0,1,0,0,1,61.0,Intermediate,Infrastruktur Internet
+SIM0289,Jawa Barat,Kerajinan,Ultra Mikro,2,3,2,4,2,3,3,70106,1,0,0,1,1,58.0,Intermediate,Infrastruktur Internet
+SIM0290,Jawa Tengah,Kerajinan,Mikro,5,3,3,3,5,1,3,1786096,1,0,1,1,0,64.0,Intermediate,Kesadaran Teknologi
+SIM0291,Jawa Barat,Jasa,Ultra Mikro,1,3,4,4,3,1,2,249347,0,0,1,0,0,63.0,Intermediate,Kesadaran Teknologi
+SIM0292,Kalimantan Timur,Kerajinan,Ultra Mikro,3,4,4,3,2,2,2,225922,1,0,1,0,1,65.0,Intermediate,Dukungan Manajemen
+SIM0293,Jawa Barat,Fashion,Mikro,9,4,3,3,3,5,4,699100,1,1,1,0,1,73.0,Intermediate,Infrastruktur Internet
+SIM0294,DKI Jakarta,Perdagangan,Mikro,6,4,2,2,4,5,4,294827,1,1,1,0,0,69.0,Intermediate,Infrastruktur Internet
+SIM0295,Jawa Tengah,Fashion,Mikro,4,3,4,5,4,5,3,1326930,1,1,1,1,1,83.0,Advanced,Keterampilan Digital
+SIM0296,Sulawesi Selatan,Kuliner,Mikro,2,3,4,5,4,2,4,968457,1,1,1,1,0,72.0,Intermediate,Kesadaran Teknologi
+SIM0297,Banten,Fashion,Ultra Mikro,3,2,2,2,3,3,3,242959,1,1,0,1,0,50.0,Developing,Keterampilan Digital
+SIM0298,Bali,Kerajinan,Kecil,22,5,1,5,5,3,3,1785608,0,1,1,0,1,78.0,Advanced,Infrastruktur Internet
+SIM0299,Jawa Barat,Kuliner,Ultra Mikro,4,3,2,2,3,5,3,119429,1,1,1,1,0,61.0,Intermediate,Infrastruktur Internet
+SIM0300,Jawa Timur,Kuliner,Kecil,26,3,3,5,3,3,3,1015689,0,1,1,1,0,68.0,Intermediate,Keterampilan Digital
+SIM0301,Bali,Fashion,Mikro,8,5,3,3,4,2,2,365198,0,1,1,1,0,72.0,Intermediate,Kesadaran Teknologi
+SIM0302,Jawa Barat,Fashion,Ultra Mikro,1,3,3,3,3,3,2,76255,1,0,1,1,1,62.0,Intermediate,Keterampilan Digital
+SIM0303,Jawa Timur,Jasa,Ultra Mikro,4,3,4,1,5,2,5,368514,1,1,1,1,0,63.0,Intermediate,Akses Perangkat
+SIM0304,DI Yogyakarta,Perdagangan,Ultra Mikro,4,4,3,3,2,3,2,26792,0,0,1,1,1,62.0,Intermediate,Dukungan Manajemen
+SIM0305,Sulawesi Selatan,Kuliner,Ultra Mikro,3,4,3,3,5,3,3,121083,0,0,1,0,1,73.0,Intermediate,Infrastruktur Internet
+SIM0306,Jawa Timur,Jasa,Ultra Mikro,3,1,2,2,5,4,1,48484,0,0,1,0,1,52.0,Intermediate,Keterampilan Digital
+SIM0307,Jawa Tengah,Jasa,Ultra Mikro,4,2,3,4,1,4,3,453502,0,1,0,0,1,57.0,Intermediate,Dukungan Manajemen
+SIM0308,Jawa Tengah,Fashion,Mikro,6,2,3,3,3,5,3,1000523,0,1,0,1,1,63.0,Intermediate,Keterampilan Digital
+SIM0309,Jawa Tengah,Jasa,Ultra Mikro,4,3,2,4,3,3,4,410476,0,0,1,1,0,61.0,Intermediate,Infrastruktur Internet
+SIM0310,Banten,Fashion,Ultra Mikro,4,3,2,3,1,3,3,748898,1,1,0,0,1,52.0,Intermediate,Dukungan Manajemen
+SIM0311,Jawa Tengah,Perdagangan,Kecil,10,3,3,2,4,3,4,733356,0,0,0,1,0,62.0,Intermediate,Akses Perangkat
+SIM0312,Sumatera Utara,Pertanian,Ultra Mikro,4,3,2,3,3,3,4,99351,0,1,0,1,0,58.0,Intermediate,Infrastruktur Internet
+SIM0313,Sulawesi Selatan,Fashion,Ultra Mikro,2,5,4,2,3,3,2,298501,0,0,1,0,0,73.0,Intermediate,Akses Perangkat
+SIM0314,Jawa Timur,Perdagangan,Ultra Mikro,4,4,2,3,2,4,2,90381,1,1,1,0,0,63.0,Intermediate,Infrastruktur Internet
+SIM0315,Jawa Timur,Perdagangan,Mikro,8,4,2,4,3,5,4,161710,1,1,1,1,0,72.0,Intermediate,Infrastruktur Internet
+SIM0316,Bali,Perdagangan,Ultra Mikro,2,4,4,3,3,1,2,209963,1,1,1,1,1,65.0,Intermediate,Kesadaran Teknologi
+SIM0317,Jawa Timur,Pertanian,Ultra Mikro,4,4,3,5,1,3,3,78304,1,0,0,1,1,67.0,Intermediate,Dukungan Manajemen
+SIM0318,Sumatera Utara,Perdagangan,Mikro,6,4,3,1,5,3,2,802883,1,0,0,0,1,67.0,Intermediate,Akses Perangkat
+SIM0319,Sulawesi Selatan,Pertanian,Ultra Mikro,3,2,4,2,3,2,4,178882,1,1,1,0,0,55.0,Intermediate,Keterampilan Digital
+SIM0320,Jawa Barat,Kerajinan,Mikro,2,5,3,4,4,4,2,51499,0,0,1,0,1,81.0,Advanced,Infrastruktur Internet
+SIM0321,Bali,Kerajinan,Mikro,9,4,5,2,3,4,5,438913,1,1,1,1,0,75.0,Intermediate,Akses Perangkat
+SIM0322,Jawa Tengah,Fashion,Mikro,10,4,5,4,3,3,4,330202,1,1,1,1,0,78.0,Advanced,Dukungan Manajemen
+SIM0323,Sumatera Utara,Kerajinan,Mikro,8,3,2,5,1,2,5,581115,1,1,1,1,1,55.0,Intermediate,Dukungan Manajemen
+SIM0324,Sumatera Utara,Kerajinan,Ultra Mikro,4,4,2,2,1,1,2,63434,0,1,1,0,0,48.0,Developing,Dukungan Manajemen
+SIM0325,DKI Jakarta,Fashion,Kecil,15,4,3,3,2,3,2,835695,0,1,1,0,0,64.0,Intermediate,Dukungan Manajemen
+SIM0326,Kalimantan Timur,Pertanian,Ultra Mikro,2,2,3,2,2,1,3,256164,0,0,0,0,0,45.0,Developing,Kesadaran Teknologi
+SIM0327,Bali,Perdagangan,Ultra Mikro,3,3,3,4,3,3,4,220939,1,1,1,0,0,65.0,Intermediate,Keterampilan Digital
+SIM0328,DI Yogyakarta,Kerajinan,Ultra Mikro,2,2,2,2,1,3,2,394639,0,0,0,0,0,44.0,Developing,Dukungan Manajemen
+SIM0329,Jawa Tengah,Jasa,Ultra Mikro,1,3,4,3,1,3,4,257887,1,1,1,1,0,60.0,Intermediate,Dukungan Manajemen
+SIM0330,DI Yogyakarta,Kerajinan,Mikro,10,2,2,5,4,3,3,409967,1,1,0,1,1,62.0,Intermediate,Keterampilan Digital
+SIM0331,Jawa Timur,Perdagangan,Ultra Mikro,1,3,3,3,3,5,1,119292,1,1,0,1,0,68.0,Intermediate,Keterampilan Digital
+SIM0332,Banten,Jasa,Ultra Mikro,1,3,3,3,3,3,2,70225,1,1,1,1,1,62.0,Intermediate,Keterampilan Digital
+SIM0333,Banten,Kuliner,Mikro,8,4,2,3,3,5,3,1309412,0,1,0,0,1,71.0,Intermediate,Infrastruktur Internet
+SIM0334,Sulawesi Selatan,Fashion,Ultra Mikro,3,1,3,4,3,3,2,57251,0,0,0,0,1,55.0,Intermediate,Keterampilan Digital
+SIM0335,Bali,Kuliner,Mikro,3,2,3,5,4,1,1,651115,0,0,1,0,0,60.0,Intermediate,Kesadaran Teknologi
+SIM0336,DI Yogyakarta,Jasa,Kecil,21,3,3,4,3,4,3,252025,1,0,1,0,0,68.0,Intermediate,Keterampilan Digital
+SIM0337,DI Yogyakarta,Kerajinan,Ultra Mikro,2,3,1,5,3,3,2,111658,0,0,1,0,0,60.0,Intermediate,Infrastruktur Internet
+SIM0338,Bali,Kuliner,Mikro,9,4,1,2,1,2,2,99549,0,1,1,0,1,47.0,Developing,Infrastruktur Internet
+SIM0339,Jawa Tengah,Kuliner,Ultra Mikro,3,2,3,4,4,3,2,165982,1,1,0,0,0,63.0,Intermediate,Keterampilan Digital
+SIM0340,Sumatera Utara,Kuliner,Ultra Mikro,2,2,2,3,1,3,4,244433,1,0,1,0,1,47.0,Developing,Dukungan Manajemen
+SIM0341,Bali,Perdagangan,Mikro,4,2,2,2,3,4,4,550397,1,0,0,1,1,53.0,Intermediate,Keterampilan Digital
+SIM0342,Kalimantan Timur,Kerajinan,Mikro,5,3,5,3,4,4,2,149984,1,1,1,1,0,76.0,Advanced,Keterampilan Digital
+SIM0343,Sulawesi Selatan,Fashion,Kecil,14,4,3,4,5,4,4,337843,1,1,1,1,0,79.0,Advanced,Infrastruktur Internet
+SIM0344,Kalimantan Timur,Kuliner,Ultra Mikro,3,3,1,3,3,4,3,315637,0,1,0,1,0,57.0,Intermediate,Infrastruktur Internet
+SIM0345,Jawa Tengah,Kerajinan,Kecil,25,4,2,5,4,3,2,895759,0,1,1,1,1,72.0,Intermediate,Infrastruktur Internet
+SIM0346,Sumatera Utara,Kuliner,Kecil,8,3,5,5,4,3,4,1801222,1,1,0,1,1,81.0,Advanced,Keterampilan Digital
+SIM0347,Bali,Pertanian,Ultra Mikro,4,2,2,4,3,2,2,179992,0,0,1,0,0,53.0,Intermediate,Keterampilan Digital
+SIM0348,Sulawesi Selatan,Kuliner,Ultra Mikro,2,1,3,2,3,3,4,92048,1,1,0,0,0,49.0,Developing,Keterampilan Digital
+SIM0349,Banten,Perdagangan,Ultra Mikro,3,2,4,1,3,2,2,229348,0,0,1,0,0,52.0,Intermediate,Akses Perangkat
+SIM0350,Kalimantan Timur,Perdagangan,Ultra Mikro,2,2,3,3,1,1,3,84776,1,1,1,0,0,45.0,Developing,Dukungan Manajemen
+SIM0351,DKI Jakarta,Kuliner,Ultra Mikro,1,2,2,2,4,2,4,118124,0,0,1,0,0,50.0,Developing,Keterampilan Digital
+SIM0352,DI Yogyakarta,Perdagangan,Ultra Mikro,3,4,4,4,3,4,2,287920,1,0,1,1,1,77.0,Advanced,Dukungan Manajemen
+SIM0353,Jawa Timur,Kerajinan,Mikro,6,5,4,2,3,4,3,407818,1,1,1,1,0,76.0,Advanced,Akses Perangkat
+SIM0354,Jawa Barat,Pertanian,Ultra Mikro,3,3,2,4,2,2,3,216746,0,0,1,1,0,55.0,Intermediate,Infrastruktur Internet
+SIM0355,Sumatera Utara,Jasa,Kecil,21,5,3,4,3,4,2,331957,1,1,1,0,1,78.0,Advanced,Infrastruktur Internet
+SIM0356,Sumatera Utara,Kuliner,Ultra Mikro,1,1,5,3,3,1,3,244604,1,1,1,0,1,54.0,Intermediate,Keterampilan Digital
+SIM0357,Sumatera Utara,Jasa,Ultra Mikro,4,3,3,2,4,2,3,264879,0,0,1,1,1,59.0,Intermediate,Akses Perangkat
+SIM0358,Jawa Timur,Fashion,Mikro,5,3,2,4,3,2,3,338975,1,1,0,0,1,58.0,Intermediate,Infrastruktur Internet
+SIM0359,Bali,Pertanian,Mikro,6,3,2,3,3,4,3,227509,1,0,1,1,1,61.0,Intermediate,Infrastruktur Internet
+SIM0360,Jawa Timur,Fashion,Kecil,26,5,2,4,2,5,3,757138,0,1,1,0,0,74.0,Intermediate,Infrastruktur Internet
+SIM0361,Jawa Timur,Fashion,Kecil,9,2,5,4,2,3,1,302679,1,0,1,0,0,65.0,Intermediate,Keterampilan Digital
+SIM0362,Jawa Timur,Kerajinan,Ultra Mikro,4,3,5,4,1,2,2,152683,0,0,1,1,1,64.0,Intermediate,Dukungan Manajemen
+SIM0363,Jawa Timur,Perdagangan,Ultra Mikro,4,3,2,3,3,3,4,503876,1,0,0,1,1,58.0,Intermediate,Infrastruktur Internet
+SIM0364,Jawa Tengah,Fashion,Mikro,3,2,2,2,3,2,2,264310,0,0,0,0,0,47.0,Developing,Keterampilan Digital
+SIM0365,DKI Jakarta,Jasa,Ultra Mikro,3,4,4,4,4,1,4,222715,1,0,1,0,0,71.0,Intermediate,Kesadaran Teknologi
+SIM0366,DKI Jakarta,Jasa,Kecil,27,2,2,5,3,3,2,954245,0,0,0,1,0,59.0,Intermediate,Keterampilan Digital
+SIM0367,Jawa Barat,Fashion,Ultra Mikro,3,5,4,3,2,3,4,638979,0,1,1,0,1,73.0,Intermediate,Dukungan Manajemen
+SIM0368,Jawa Timur,Jasa,Mikro,4,4,4,4,4,2,3,108478,1,1,1,1,1,74.0,Intermediate,Kesadaran Teknologi
+SIM0369,DI Yogyakarta,Perdagangan,Ultra Mikro,3,1,3,3,2,5,1,221083,1,0,1,0,1,55.0,Intermediate,Keterampilan Digital
+SIM0370,Jawa Tengah,Jasa,Mikro,3,5,3,3,4,5,3,1166446,0,1,1,0,0,83.0,Advanced,Infrastruktur Internet
+SIM0371,DI Yogyakarta,Kuliner,Kecil,8,5,5,4,3,5,4,332380,1,0,1,1,0,89.0,Advanced,Dukungan Manajemen
+SIM0372,Jawa Barat,Fashion,Mikro,9,1,3,4,2,3,2,368559,0,0,1,0,0,52.0,Intermediate,Keterampilan Digital
+SIM0373,Jawa Barat,Perdagangan,Mikro,5,5,4,2,4,4,3,895501,0,1,1,1,0,79.0,Advanced,Akses Perangkat
+SIM0374,Bali,Pertanian,Kecil,6,5,4,3,3,3,4,376407,1,1,1,0,0,76.0,Advanced,Akses Perangkat
+SIM0375,Sumatera Utara,Perdagangan,Ultra Mikro,3,5,3,3,5,2,5,163449,0,1,1,1,1,75.0,Intermediate,Kesadaran Teknologi
+SIM0376,Sumatera Utara,Fashion,Ultra Mikro,3,3,3,3,4,4,2,95332,0,1,1,0,1,68.0,Intermediate,Keterampilan Digital
+SIM0377,Banten,Kerajinan,Ultra Mikro,3,1,1,2,3,3,3,416877,0,0,0,0,0,41.0,Developing,Keterampilan Digital
+SIM0378,Jawa Barat,Kerajinan,Ultra Mikro,4,4,1,3,2,3,4,455766,0,1,0,0,0,56.0,Intermediate,Infrastruktur Internet
+SIM0379,DKI Jakarta,Pertanian,Ultra Mikro,4,4,2,3,3,3,2,94120,1,0,1,1,1,63.0,Intermediate,Infrastruktur Internet
+SIM0380,Jawa Tengah,Pertanian,Ultra Mikro,4,2,2,2,3,3,3,162005,0,1,1,0,0,50.0,Developing,Keterampilan Digital
+SIM0381,DI Yogyakarta,Perdagangan,Mikro,6,3,3,3,5,2,2,571504,0,0,1,0,0,65.0,Intermediate,Kesadaran Teknologi
+SIM0382,Sumatera Utara,Perdagangan,Mikro,2,3,2,4,4,5,3,758926,0,0,1,0,1,70.0,Intermediate,Infrastruktur Internet
+SIM0383,Bali,Perdagangan,Ultra Mikro,2,4,2,4,2,3,4,310515,0,1,1,1,1,63.0,Intermediate,Infrastruktur Internet
+SIM0384,Banten,Fashion,Mikro,7,3,2,4,4,3,4,646035,1,1,1,1,0,64.0,Intermediate,Infrastruktur Internet
+SIM0385,DKI Jakarta,Fashion,Mikro,6,2,3,4,4,3,1,220584,0,1,0,1,0,63.0,Intermediate,Keterampilan Digital
+SIM0386,Banten,Pertanian,Ultra Mikro,2,3,2,4,3,1,3,193603,0,1,1,0,1,55.0,Intermediate,Kesadaran Teknologi
+SIM0387,Sulawesi Selatan,Pertanian,Mikro,8,2,1,4,2,3,3,586473,0,0,1,0,0,49.0,Developing,Infrastruktur Internet
+SIM0388,Jawa Barat,Kuliner,Mikro,3,4,3,4,3,3,3,441098,1,1,0,0,1,70.0,Intermediate,Infrastruktur Internet
+SIM0389,Sulawesi Selatan,Pertanian,Kecil,21,3,4,5,2,3,3,1456668,0,0,1,0,0,71.0,Intermediate,Dukungan Manajemen
+SIM0390,Bali,Pertanian,Kecil,18,3,4,4,4,5,2,469009,0,1,1,0,0,78.0,Advanced,Keterampilan Digital
+SIM0391,Jawa Timur,Fashion,Mikro,10,4,3,4,3,2,3,277478,0,1,1,0,1,67.0,Intermediate,Kesadaran Teknologi
+SIM0392,Jawa Barat,Kuliner,Mikro,8,3,3,4,4,3,2,1156241,0,1,1,0,0,70.0,Intermediate,Keterampilan Digital
+SIM0393,Jawa Barat,Kuliner,Mikro,4,4,1,3,5,4,1,621082,1,0,1,0,0,68.0,Intermediate,Infrastruktur Internet
+SIM0394,DKI Jakarta,Jasa,Ultra Mikro,4,3,4,3,3,2,1,283081,0,0,1,0,1,63.0,Intermediate,Kesadaran Teknologi
+SIM0395,Sulawesi Selatan,Pertanian,Mikro,10,2,4,4,3,3,1,277670,0,1,0,0,1,64.0,Intermediate,Keterampilan Digital
+SIM0396,Sumatera Utara,Perdagangan,Mikro,5,3,3,3,3,4,2,493322,0,1,1,0,0,65.0,Intermediate,Keterampilan Digital
+SIM0397,Jawa Timur,Perdagangan,Mikro,4,3,5,3,2,2,1,1234408,1,1,1,1,0,66.0,Intermediate,Dukungan Manajemen
+SIM0398,DI Yogyakarta,Perdagangan,Mikro,9,4,5,4,3,3,1,289851,1,1,1,1,1,78.0,Advanced,Dukungan Manajemen
+SIM0399,Sulawesi Selatan,Kerajinan,Ultra Mikro,1,2,4,1,3,5,1,134175,1,1,0,0,0,61.0,Intermediate,Akses Perangkat
+SIM0400,Banten,Kuliner,Ultra Mikro,3,5,3,3,1,2,4,55917,0,1,1,0,1,63.0,Intermediate,Dukungan Manajemen
+SIM0401,Jawa Barat,Kerajinan,Ultra Mikro,1,1,4,4,4,3,4,246860,0,0,1,1,1,62.0,Intermediate,Keterampilan Digital
+SIM0402,Banten,Kuliner,Mikro,3,4,4,3,4,2,3,468566,1,0,1,1,0,71.0,Intermediate,Kesadaran Teknologi
+SIM0403,Bali,Perdagangan,Ultra Mikro,4,4,3,3,4,3,3,395660,1,1,1,1,0,70.0,Intermediate,Infrastruktur Internet
+SIM0404,Jawa Barat,Pertanian,Mikro,9,2,2,3,3,5,4,174614,1,0,0,0,1,59.0,Intermediate,Keterampilan Digital
+SIM0405,Jawa Timur,Fashion,Ultra Mikro,4,5,3,2,3,2,2,285166,0,1,0,1,1,66.0,Intermediate,Akses Perangkat
+SIM0406,Sulawesi Selatan,Kuliner,Mikro,2,5,3,4,4,4,3,450467,0,1,1,0,1,81.0,Advanced,Infrastruktur Internet
+SIM0407,Sumatera Utara,Jasa,Ultra Mikro,4,3,4,5,2,2,2,192319,1,1,1,0,0,66.0,Intermediate,Dukungan Manajemen
+SIM0408,Kalimantan Timur,Kerajinan,Mikro,3,2,2,3,3,4,4,650937,0,1,1,1,0,56.0,Intermediate,Keterampilan Digital
+SIM0409,DI Yogyakarta,Perdagangan,Ultra Mikro,2,2,3,4,3,4,4,424784,0,1,1,0,1,63.0,Intermediate,Keterampilan Digital
+SIM0410,Banten,Jasa,Ultra Mikro,1,3,4,3,5,3,5,187590,0,1,1,1,0,72.0,Intermediate,Keterampilan Digital
+SIM0411,Kalimantan Timur,Fashion,Kecil,16,3,3,3,4,5,3,3540975,0,1,1,1,1,73.0,Intermediate,Keterampilan Digital
+SIM0412,Banten,Kuliner,Kecil,5,4,3,4,5,4,3,760033,0,0,1,1,1,79.0,Advanced,Infrastruktur Internet
+SIM0413,Banten,Fashion,Ultra Mikro,2,2,4,4,4,3,4,143941,0,0,0,0,1,67.0,Intermediate,Keterampilan Digital
+SIM0414,Bali,Perdagangan,Ultra Mikro,1,5,5,2,2,2,3,333242,1,1,1,0,0,71.0,Intermediate,Akses Perangkat
+SIM0415,DKI Jakarta,Kuliner,Ultra Mikro,4,2,4,3,3,1,2,276667,0,1,1,0,1,55.0,Intermediate,Kesadaran Teknologi
+SIM0416,Jawa Tengah,Pertanian,Mikro,3,1,4,2,4,3,3,174669,1,0,0,0,0,56.0,Intermediate,Keterampilan Digital
+SIM0417,Jawa Timur,Perdagangan,Ultra Mikro,1,4,2,3,3,4,3,187406,1,1,0,1,1,66.0,Intermediate,Infrastruktur Internet
+SIM0418,Jawa Tengah,Pertanian,Mikro,5,2,2,5,3,4,1,570717,0,0,1,1,1,62.0,Intermediate,Keterampilan Digital
+SIM0419,Jawa Barat,Fashion,Ultra Mikro,4,2,2,3,4,3,2,194871,0,1,0,0,0,56.0,Intermediate,Keterampilan Digital
+SIM0420,Sulawesi Selatan,Perdagangan,Ultra Mikro,3,3,3,1,4,3,3,81299,0,0,1,0,0,59.0,Intermediate,Akses Perangkat
+SIM0421,Sumatera Utara,Kuliner,Mikro,8,2,4,2,4,3,2,717650,0,0,1,1,0,61.0,Intermediate,Keterampilan Digital
+SIM0422,Bali,Kuliner,Mikro,2,3,4,3,4,5,3,123560,0,0,1,1,1,75.0,Intermediate,Keterampilan Digital
+SIM0423,Bali,Kerajinan,Ultra Mikro,2,2,2,5,3,3,2,70154,1,1,1,0,1,59.0,Intermediate,Keterampilan Digital
+SIM0424,DI Yogyakarta,Kuliner,Ultra Mikro,3,3,5,3,3,3,2,75307,1,1,1,1,0,70.0,Intermediate,Keterampilan Digital
+SIM0425,Jawa Timur,Pertanian,Ultra Mikro,1,5,2,2,1,3,2,68981,1,1,1,0,0,59.0,Intermediate,Dukungan Manajemen
+SIM0426,Jawa Tengah,Pertanian,Ultra Mikro,3,2,2,3,4,4,2,361773,1,0,1,0,1,59.0,Intermediate,Keterampilan Digital
+SIM0427,DI Yogyakarta,Fashion,Kecil,29,5,4,3,3,3,3,416240,1,0,1,0,1,76.0,Advanced,Akses Perangkat
+SIM0428,Sumatera Utara,Kuliner,Ultra Mikro,1,4,4,3,3,1,4,241070,0,1,0,1,1,65.0,Intermediate,Kesadaran Teknologi
+SIM0429,Banten,Jasa,Mikro,3,3,2,1,3,5,5,481326,0,1,0,0,0,58.0,Intermediate,Akses Perangkat
+SIM0430,Jawa Barat,Jasa,Kecil,11,5,2,3,2,3,5,3894294,0,1,0,0,1,67.0,Intermediate,Infrastruktur Internet
+SIM0431,Banten,Kuliner,Ultra Mikro,1,4,4,4,1,3,5,470195,0,1,1,0,1,68.0,Intermediate,Dukungan Manajemen
+SIM0432,Jawa Timur,Kerajinan,Ultra Mikro,1,2,3,1,2,3,4,34439,1,0,0,0,0,46.0,Developing,Akses Perangkat
+SIM0433,DI Yogyakarta,Perdagangan,Ultra Mikro,4,4,2,3,2,3,4,253553,0,1,0,0,0,60.0,Intermediate,Infrastruktur Internet
+SIM0434,Sulawesi Selatan,Fashion,Mikro,5,3,3,2,5,2,4,220333,0,0,1,0,0,62.0,Intermediate,Akses Perangkat
+SIM0435,Jawa Tengah,Kerajinan,Ultra Mikro,2,3,2,4,2,4,3,165447,1,0,1,1,0,61.0,Intermediate,Infrastruktur Internet
+SIM0436,DKI Jakarta,Perdagangan,Ultra Mikro,1,3,4,3,5,3,3,141942,0,0,1,1,1,72.0,Intermediate,Keterampilan Digital
+SIM0437,Bali,Kuliner,Ultra Mikro,1,4,2,3,5,3,3,289143,0,1,1,1,1,69.0,Intermediate,Infrastruktur Internet
+SIM0438,Jawa Timur,Kuliner,Mikro,9,2,2,4,3,3,3,144701,0,1,1,1,0,56.0,Intermediate,Keterampilan Digital
+SIM0439,Banten,Perdagangan,Kecil,18,3,3,4,5,4,1,1144775,0,0,1,1,0,76.0,Advanced,Keterampilan Digital
+SIM0440,Jawa Barat,Jasa,Mikro,6,3,2,3,5,3,2,144902,0,0,1,0,1,64.0,Intermediate,Infrastruktur Internet
+SIM0441,Jawa Tengah,Kerajinan,Mikro,8,2,4,5,2,3,4,113827,0,1,1,0,1,64.0,Intermediate,Keterampilan Digital
+SIM0442,Jawa Timur,Pertanian,Ultra Mikro,1,3,2,2,4,1,3,176689,0,1,0,1,0,52.0,Intermediate,Kesadaran Teknologi
+SIM0443,Sulawesi Selatan,Fashion,Ultra Mikro,2,3,3,1,1,1,3,54731,0,0,0,1,0,44.0,Developing,Akses Perangkat
+SIM0444,Jawa Tengah,Kerajinan,Mikro,2,4,3,3,4,3,3,188437,0,0,1,1,0,70.0,Intermediate,Infrastruktur Internet
+SIM0445,Jawa Tengah,Pertanian,Ultra Mikro,4,4,5,3,3,2,3,639945,0,1,1,1,1,72.0,Intermediate,Kesadaran Teknologi
+SIM0446,Jawa Timur,Fashion,Ultra Mikro,3,2,3,1,3,3,3,119098,1,0,0,1,0,51.0,Intermediate,Akses Perangkat
+SIM0447,DKI Jakarta,Jasa,Mikro,10,4,3,2,4,3,5,295793,1,1,0,1,0,67.0,Intermediate,Akses Perangkat
+SIM0448,Jawa Timur,Jasa,Ultra Mikro,3,1,3,4,2,2,2,96888,0,1,0,0,0,49.0,Developing,Keterampilan Digital
+SIM0449,Bali,Jasa,Mikro,7,3,5,3,3,4,1,426749,1,1,1,0,0,73.0,Intermediate,Keterampilan Digital
+SIM0450,Jawa Timur,Kuliner,Ultra Mikro,2,3,2,3,3,4,3,191861,0,1,0,1,1,61.0,Intermediate,Infrastruktur Internet
+SIM0451,Jawa Tengah,Perdagangan,Mikro,5,3,5,5,3,3,4,687168,1,0,1,1,1,76.0,Advanced,Keterampilan Digital
+SIM0452,Jawa Timur,Jasa,Kecil,5,3,4,5,4,3,4,776358,0,0,1,1,0,75.0,Intermediate,Keterampilan Digital
+SIM0453,DKI Jakarta,Perdagangan,Ultra Mikro,3,2,1,2,3,1,2,133507,0,0,0,0,0,40.0,Developing,Infrastruktur Internet
+SIM0454,Kalimantan Timur,Kerajinan,Mikro,6,3,2,3,4,3,2,349929,1,0,1,0,0,61.0,Intermediate,Infrastruktur Internet
+SIM0455,Sulawesi Selatan,Kerajinan,Ultra Mikro,4,5,4,3,4,2,3,96937,0,1,1,0,0,76.0,Advanced,Kesadaran Teknologi
+SIM0456,Bali,Kerajinan,Mikro,7,2,2,4,4,4,4,853859,1,0,0,0,1,62.0,Intermediate,Keterampilan Digital
+SIM0457,Bali,Perdagangan,Ultra Mikro,2,2,4,5,1,4,2,65318,1,1,1,1,1,64.0,Intermediate,Dukungan Manajemen
+SIM0458,DKI Jakarta,Kerajinan,Ultra Mikro,4,3,3,5,1,2,3,68291,1,1,1,1,0,59.0,Intermediate,Dukungan Manajemen
+SIM0459,Jawa Tengah,Fashion,Ultra Mikro,2,3,1,3,2,4,4,415008,0,1,1,0,1,54.0,Intermediate,Infrastruktur Internet
+SIM0460,Sumatera Utara,Kerajinan,Ultra Mikro,3,2,3,4,1,1,3,34226,0,1,1,0,0,46.0,Developing,Dukungan Manajemen
+SIM0461,Bali,Fashion,Ultra Mikro,2,3,3,5,4,4,2,107007,1,1,1,1,0,74.0,Intermediate,Keterampilan Digital
+SIM0462,Jawa Tengah,Kuliner,Ultra Mikro,2,3,4,2,3,3,4,98444,1,0,1,1,0,63.0,Intermediate,Akses Perangkat
+SIM0463,Banten,Pertanian,Mikro,2,4,2,3,2,5,3,205660,0,1,1,1,0,66.0,Intermediate,Infrastruktur Internet
+SIM0464,Jawa Barat,Kuliner,Ultra Mikro,1,2,2,3,3,2,3,296084,0,0,1,1,0,50.0,Developing,Keterampilan Digital
+SIM0465,Jawa Barat,Jasa,Ultra Mikro,2,3,2,1,4,2,2,67841,1,0,0,1,0,52.0,Intermediate,Akses Perangkat
+SIM0466,DKI Jakarta,Jasa,Mikro,7,5,1,3,3,3,3,693431,0,0,0,0,0,64.0,Intermediate,Infrastruktur Internet
+SIM0467,DI Yogyakarta,Perdagangan,Ultra Mikro,2,3,3,4,5,3,1,53782,1,1,1,1,1,71.0,Intermediate,Keterampilan Digital
+SIM0468,Jawa Timur,Kerajinan,Ultra Mikro,1,3,3,2,3,2,2,129124,1,0,1,0,0,56.0,Intermediate,Akses Perangkat
+SIM0469,Jawa Tengah,Jasa,Ultra Mikro,1,3,3,3,4,4,4,117725,1,0,0,0,0,68.0,Intermediate,Keterampilan Digital
+SIM0470,Bali,Perdagangan,Mikro,4,3,5,5,3,2,3,56729,0,1,1,0,1,73.0,Intermediate,Kesadaran Teknologi
+SIM0471,Jawa Timur,Pertanian,Mikro,9,4,4,5,4,3,2,121201,0,1,1,0,0,80.0,Advanced,Kesadaran Teknologi
+SIM0472,Bali,Fashion,Mikro,5,3,4,3,3,4,3,191249,1,1,0,1,0,69.0,Intermediate,Keterampilan Digital
+SIM0473,Banten,Jasa,Mikro,10,3,3,5,3,3,5,348661,0,1,1,0,1,68.0,Intermediate,Keterampilan Digital
+SIM0474,Jawa Tengah,Pertanian,Mikro,8,4,2,3,2,5,4,353179,0,1,1,0,1,66.0,Intermediate,Infrastruktur Internet
+SIM0475,Jawa Barat,Jasa,Ultra Mikro,2,4,3,3,2,3,5,123156,0,1,1,0,0,64.0,Intermediate,Dukungan Manajemen
+SIM0476,Banten,Kuliner,Mikro,2,4,3,5,3,4,3,479091,1,1,1,1,1,76.0,Advanced,Infrastruktur Internet
+SIM0477,Jawa Tengah,Kuliner,Ultra Mikro,1,2,3,2,5,4,3,415688,0,0,0,0,0,63.0,Intermediate,Keterampilan Digital
+SIM0478,Banten,Kuliner,Ultra Mikro,4,2,3,3,3,2,4,149820,0,1,0,0,1,54.0,Intermediate,Keterampilan Digital
+SIM0479,Kalimantan Timur,Perdagangan,Mikro,6,1,4,5,5,3,2,258935,1,1,1,1,1,68.0,Intermediate,Keterampilan Digital
+SIM0480,Kalimantan Timur,Pertanian,Ultra Mikro,3,4,3,3,3,2,3,51329,0,1,1,0,1,64.0,Intermediate,Kesadaran Teknologi
+SIM0481,Jawa Timur,Kuliner,Ultra Mikro,3,2,3,3,1,2,4,120250,1,1,1,1,0,48.0,Developing,Dukungan Manajemen
+SIM0482,Bali,Jasa,Mikro,9,3,2,4,3,2,3,138291,0,1,0,1,0,58.0,Intermediate,Infrastruktur Internet
+SIM0483,Bali,Kuliner,Mikro,5,2,3,4,5,4,2,626584,0,1,0,0,0,69.0,Intermediate,Keterampilan Digital
+SIM0484,Sumatera Utara,Kuliner,Ultra Mikro,2,4,2,3,4,3,2,55329,1,1,1,0,1,66.0,Intermediate,Infrastruktur Internet
+SIM0485,Banten,Fashion,Kecil,19,3,2,3,3,3,2,144571,0,1,1,0,0,58.0,Intermediate,Infrastruktur Internet
+SIM0486,Jawa Tengah,Jasa,Kecil,12,4,5,5,4,4,3,705689,1,1,1,1,1,87.0,Advanced,Keterampilan Digital
+SIM0487,Sumatera Utara,Pertanian,Ultra Mikro,3,4,3,4,2,5,4,192405,0,1,1,0,0,73.0,Intermediate,Dukungan Manajemen
+SIM0488,DI Yogyakarta,Fashion,Mikro,7,5,1,5,3,3,2,151708,0,0,0,1,0,70.0,Intermediate,Infrastruktur Internet
+SIM0489,DKI Jakarta,Kerajinan,Mikro,6,3,4,5,3,2,3,527824,0,0,1,1,1,69.0,Intermediate,Kesadaran Teknologi
+SIM0490,DI Yogyakarta,Kuliner,Ultra Mikro,3,1,3,3,1,2,3,118819,1,0,1,0,0,43.0,Developing,Keterampilan Digital
+SIM0491,Bali,Pertanian,Kecil,11,3,4,4,5,4,3,591356,1,1,1,1,0,78.0,Advanced,Keterampilan Digital
+SIM0492,Bali,Kuliner,Mikro,7,4,2,5,2,3,4,64744,1,1,1,0,1,66.0,Intermediate,Infrastruktur Internet
+SIM0493,Jawa Barat,Kuliner,Ultra Mikro,4,5,4,5,4,1,5,102798,1,1,1,0,0,79.0,Advanced,Kesadaran Teknologi
+SIM0494,DI Yogyakarta,Kuliner,Mikro,4,4,4,1,3,4,3,781465,0,1,0,0,0,68.0,Intermediate,Akses Perangkat
+SIM0495,Kalimantan Timur,Fashion,Ultra Mikro,2,4,4,3,4,4,3,93483,1,1,1,0,1,77.0,Advanced,Akses Perangkat
+SIM0496,Jawa Barat,Pertanian,Kecil,26,4,4,2,3,3,3,1965639,0,0,1,1,1,70.0,Intermediate,Akses Perangkat
+SIM0497,Bali,Kerajinan,Kecil,13,4,2,4,4,3,2,665439,0,0,1,1,0,69.0,Intermediate,Infrastruktur Internet
+SIM0498,Bali,Perdagangan,Ultra Mikro,3,3,3,4,2,2,2,105816,1,1,1,1,0,59.0,Intermediate,Dukungan Manajemen
+SIM0499,Jawa Barat,Kuliner,Ultra Mikro,3,5,3,2,4,2,4,137479,0,0,1,0,0,69.0,Intermediate,Akses Perangkat
+SIM0500,DI Yogyakarta,Pertanian,Ultra Mikro,2,4,3,5,4,3,3,181641,1,1,0,1,1,76.0,Advanced,Infrastruktur Internet
