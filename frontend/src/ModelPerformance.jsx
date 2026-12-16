@@ -46,6 +46,26 @@ export default function ModelPerformance() {
   const [report, setReport] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [selectedK, setSelectedK] = useState(5);
+  const selected = report?.metrics || {};
+  const matrix = report?.confusion_matrix;
+  const isDemo = report?.dataset_type === "synthetic_demo";
+  const cvSummary = report?.cross_validation?.summary || [];
+const cvFolds = report?.cross_validation?.folds || [];
+
+const selectedCvSummary = cvSummary.filter(
+  (item) => Number(item.k) === selectedK
+);
+
+const selectedCvFolds = cvFolds.filter(
+  (item) => Number(item.k) === selectedK
+);
+
+const cvChartData = selectedCvSummary.map((item) => ({
+  model: item.model,
+  Accuracy: Number(item.accuracy_mean) * 100,
+  "Macro F1": Number(item.f1_macro_mean) * 100
+}));
 
   async function loadPerformance(signal) {
     setLoading(true);
@@ -98,10 +118,6 @@ export default function ModelPerformance() {
       "F1 Score": Number(model.f1_score) * 100
     }));
   }, [report]);
-
-  const selected = report?.metrics || {};
-  const matrix = report?.confusion_matrix;
-  const isDemo = report?.dataset_type === "synthetic_demo";
 
   return (
     <div className="model-performance-page">
@@ -282,6 +298,163 @@ export default function ModelPerformance() {
             </div>
           </section>
 
+
+{cvSummary.length > 0 && (
+  <section className="model-panel">
+
+    <div className="model-panel-heading">
+      <div>
+        <span className="section-kicker">
+          CROSS VALIDATION RESULTS
+        </span>
+        <h3>5-Fold vs 10-Fold Cross Validation</h3>
+        <p>
+          Perbandingan performa model menggunakan Stratified K-Fold.
+        </p>
+      </div>
+    </div>
+
+    <div className="cv-k-selector">
+      <button
+        type="button"
+        className={`cv-k-button ${selectedK === 5 ? "active" : ""}`}
+        onClick={() => setSelectedK(5)}
+      >
+        K = 5
+      </button>
+
+      <button
+        type="button"
+        className={`cv-k-button ${selectedK === 10 ? "active" : ""}`}
+        onClick={() => setSelectedK(10)}
+      >
+        K = 10
+      </button>
+    </div>
+
+    <div className="model-chart-area">
+      <ResponsiveContainer width="100%" height="100%">
+        <BarChart
+          data={cvChartData}
+          margin={{ top: 10, right: 15, left: 0, bottom: 5 }}
+        >
+          <CartesianGrid
+            strokeDasharray="3 3"
+            vertical={false}
+            stroke="#e9e4da"
+          />
+
+          <XAxis dataKey="model" />
+
+          <YAxis
+            domain={[0, 100]}
+            tickFormatter={(value) => `${value}%`}
+          />
+
+          <Tooltip
+            formatter={(value) => [
+              `${Number(value).toFixed(2)}%`
+            ]}
+          />
+
+          <Legend />
+
+          <Bar
+            dataKey="Accuracy"
+            fill="#71845b"
+            radius={[5, 5, 0, 0]}
+          />
+
+          <Bar
+            dataKey="Macro F1"
+            fill="#c87952"
+            radius={[5, 5, 0, 0]}
+          />
+
+        </BarChart>
+      </ResponsiveContainer>
+    </div>
+
+    <div className="model-table-wrap">
+      <table className="model-comparison-table">
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Accuracy Mean ± Std</th>
+            <th>Precision</th>
+            <th>Recall</th>
+            <th>Macro F1 Mean ± Std</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {selectedCvSummary.map((item) => (
+            <tr key={`${item.model}-${item.k}`}>
+              <td><strong>{item.model}</strong></td>
+
+              <td>
+                {formatPercent(item.accuracy_mean)}
+                {" ± "}
+                {formatPercent(item.accuracy_std)}
+              </td>
+
+              <td>{formatPercent(item.precision_macro_mean)}</td>
+
+              <td>{formatPercent(item.recall_macro_mean)}</td>
+
+              <td>
+                <strong>
+                  {formatPercent(item.f1_macro_mean)}
+                </strong>
+                {" ± "}
+                {formatPercent(item.f1_macro_std)}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div className="model-table-wrap cv-fold-table">
+      <h4>Detailed Fold Results — K={selectedK}</h4>
+
+      <table className="model-comparison-table">
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Fold</th>
+            <th>Accuracy</th>
+            <th>Precision</th>
+            <th>Recall</th>
+            <th>Macro F1</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {selectedCvFolds.map((item) => (
+            <tr key={`${item.model}-${item.k}-${item.fold}`}>
+              <td>{item.model}</td>
+              <td>{item.fold}</td>
+              <td>{formatPercent(item.accuracy)}</td>
+              <td>{formatPercent(item.precision_macro)}</td>
+              <td>{formatPercent(item.recall_macro)}</td>
+              <td>{formatPercent(item.f1_macro)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <p className="cv-note">
+      Mean represents the average score across folds.
+      Standard deviation (Std) indicates variation between folds.
+      Higher mean and lower standard deviation generally indicate
+      stronger and more consistent performance.
+    </p>
+
+  </section>
+)}
+
           <section className="model-panel">
             <div className="model-panel-heading">
               <div>
@@ -329,13 +502,15 @@ export default function ModelPerformance() {
             <div>
               <strong>Catatan interpretasi dan validitas</strong>
               <p>
-                Evaluasi saat ini menggunakan satu pembagian train-test 80:20
-                dengan random state 42. Label target pada dataset demo dibuat
-                berdasarkan aturan simulasi. Karena itu, skor yang sangat tinggi
-                dapat mencerminkan pola label buatan dan tidak boleh ditafsirkan
-                sebagai akurasi pada populasi UMKM sebenarnya. Validasi lebih
-                lanjut memerlukan data nyata dengan label yang dikumpulkan dan
-                diperiksa secara independen.
+                Evaluasi mencakup Stratified 5-Fold dan 10-Fold Cross
+                Validation pada 80% data training, serta pengujian
+                terpisah menggunakan 20% held-out testing.
+                Dataset yang digunakan masih berupa data sintetis,
+                sehingga hasil evaluasi hanya menunjukkan kemampuan
+                model mempelajari pola pada data simulasi dan bukan
+                bukti performa pada populasi UMKM sebenarnya.
+                Pengujian lebih lanjut memerlukan data nyata dengan
+                label yang dikumpulkan secara independen.
               </p>
             </div>
           </section>

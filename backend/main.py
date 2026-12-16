@@ -109,6 +109,7 @@ def predict_business(assessment: BusinessAssessment):
             detail=str(error)
         )
 
+
 @app.get("/model-performance")
 def get_model_performance():
     base_dir = Path(__file__).resolve().parent
@@ -117,6 +118,9 @@ def get_model_performance():
     comparison_file = model_dir / "model_comparison.csv"
     metadata_file = model_dir / "model_metadata.json"
     confusion_file = model_dir / "confusion_matrix.csv"
+
+    cv_summary_file = model_dir / "cross_validation_summary.csv"
+    cv_folds_file = model_dir / "cross_validation_folds.csv"
 
     if not comparison_file.exists():
         raise HTTPException(
@@ -142,6 +146,7 @@ def get_model_performance():
         )
 
     models = []
+
     for _, row in comparison.iterrows():
         models.append({
             "model": str(row["Model"]),
@@ -152,26 +157,73 @@ def get_model_performance():
         })
 
     metadata = {}
+
     if metadata_file.exists():
         with open(metadata_file, "r", encoding="utf-8") as file:
             metadata = json.load(file)
 
     confusion_matrix_data = None
+
     if confusion_file.exists():
         matrix_df = pd.read_csv(confusion_file, index_col=0)
+
         confusion_matrix_data = {
-            "labels": [str(label) for label in matrix_df.index.tolist()],
+            "labels": [
+                str(label) for label in matrix_df.index.tolist()
+            ],
             "values": matrix_df.fillna(0).astype(int).values.tolist()
         }
 
+    cv_summary = []
+
+    if cv_summary_file.exists():
+        cv_df = pd.read_csv(cv_summary_file)
+
+        for _, row in cv_df.iterrows():
+            cv_summary.append({
+                "model": str(row["Model"]),
+                "k": int(row["K"]),
+                "accuracy_mean": float(row["Accuracy Mean"]),
+                "accuracy_std": float(row["Accuracy Std"]),
+                "precision_macro_mean": float(row["Precision Macro Mean"]),
+                "precision_macro_std": float(row["Precision Macro Std"]),
+                "recall_macro_mean": float(row["Recall Macro Mean"]),
+                "recall_macro_std": float(row["Recall Macro Std"]),
+                "f1_macro_mean": float(row["F1 Macro Mean"]),
+                "f1_macro_std": float(row["F1 Macro Std"])
+            })
+
+    cv_folds = []
+
+    if cv_folds_file.exists():
+        folds_df = pd.read_csv(cv_folds_file)
+
+        for _, row in folds_df.iterrows():
+            cv_folds.append({
+                "model": str(row["Model"]),
+                "k": int(row["K"]),
+                "fold": int(row["Fold"]),
+                "accuracy": float(row["Accuracy"]),
+                "precision_macro": float(row["Precision Macro"]),
+                "recall_macro": float(row["Recall Macro"]),
+                "f1_macro": float(row["F1 Macro"])
+            })
+
     selected_model = metadata.get("model_name")
+
     selected_row = next(
-        (model for model in models if model["model"] == selected_model),
+        (
+            model for model in models
+            if model["model"] == selected_model
+        ),
         None
     )
 
     if selected_row is None and models:
-        selected_row = max(models, key=lambda item: item["f1_score"])
+        selected_row = max(
+            models,
+            key=lambda item: item["f1_score"]
+        )
         selected_model = selected_row["model"]
 
     return {
@@ -179,14 +231,22 @@ def get_model_performance():
         "dataset_type": metadata.get("dataset_type", "unknown"),
         "selected_model": selected_model,
         "selection_metric": metadata.get(
-            "selection_metric", "Macro F1 Score"
+            "selection_metric",
+            "Macro F1 Score"
         ),
+
         "metrics": {
             "accuracy": selected_row["accuracy"],
             "precision": selected_row["precision"],
             "recall": selected_row["recall"],
             "f1_score": selected_row["f1_score"]
         } if selected_row else {},
+
         "models": models,
-        "confusion_matrix": confusion_matrix_data
+        "confusion_matrix": confusion_matrix_data,
+
+        "cross_validation": {
+            "summary": cv_summary,
+            "folds": cv_folds
+        }
     }
