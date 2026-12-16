@@ -56,8 +56,7 @@ const navigation = [
   { id: "roadmap", label: "Growth Roadmap", icon: Target },
   { id: "learning", label: "Digital Learning", icon: BookOpen },
   { id: "explore", label: "Explore UMKM", icon: MapPin },
-  { id: "performance", label: "Model Performance", icon: ChartNoAxesCombined },
-  { id: "explore", label: "Explore UMKM", icon: MapPin }
+  { id: "performance", label: "Model Performance", icon: ChartNoAxesCombined }
 ];
 
 const demoBarrierData = [
