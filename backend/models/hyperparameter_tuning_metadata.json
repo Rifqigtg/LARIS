@@ -1,0 +1,14 @@
+{
+    "project": "LARIS",
+    "dataset_type": "synthetic_demo",
+    "training_rows": 400,
+    "held_out_test_rows": 100,
+    "tuning_method": "GridSearchCV",
+    "cv_strategy": "StratifiedKFold",
+    "cv_folds": 5,
+    "selection_metric": "f1_macro",
+    "selected_model_by_cv_macro_f1": "Logistic Regression",
+    "selected_model_best_cv_macro_f1": 0.9850383174175914,
+    "production_model_overwritten": false,
+    "warning": "The dataset and target labels are synthetic demonstration data. Results do not establish real-world SME prediction performance."
+}

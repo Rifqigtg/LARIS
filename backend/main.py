@@ -109,6 +109,72 @@ def predict_business(assessment: BusinessAssessment):
             detail=str(error)
         )
 
+def load_hyperparameter_tuning(model_dir: Path):
+    results_file = model_dir / "hyperparameter_tuning_results.csv"
+    metadata_file = model_dir / "hyperparameter_tuning_metadata.json"
+
+    if not results_file.exists():
+        return {
+            "available": False,
+            "results": [],
+            "message": "Hyperparameter tuning results are not available."
+        }
+
+    # Load experiment results
+    tuning_df = pd.read_csv(results_file)
+
+    # Load experiment metadata
+    metadata = {}
+    if metadata_file.exists():
+        with open(metadata_file, "r", encoding="utf-8") as file:
+            metadata = json.load(file)
+
+    results = []
+
+    for _, row in tuning_df.iterrows():
+        raw_parameters = row.get("best_parameters")
+
+        # Convert JSON parameter strings into Python dictionaries
+        if isinstance(raw_parameters, str):
+            try:
+                parameters = json.loads(raw_parameters)
+            except json.JSONDecodeError:
+                parameters = raw_parameters
+        else:
+            parameters = None
+
+        def safe_float(value):
+            if pd.isna(value):
+                return None
+            return float(value)
+
+        results.append({
+            "model": str(row["model"]),
+            "version": str(row["version"]),
+            "cv_macro_f1": safe_float(row["cv_macro_f1"]),
+            "best_parameters": parameters,
+            "accuracy": safe_float(row["accuracy"]),
+            "precision_macro": safe_float(row["precision_macro"]),
+            "recall_macro": safe_float(row["recall_macro"]),
+            "f1_macro": safe_float(row["f1_macro"])
+        })
+
+    return {
+        "available": True,
+        "tuning_method": metadata.get("tuning_method", "GridSearchCV"),
+        "cv_strategy": metadata.get("cv_strategy", "StratifiedKFold"),
+        "cv_folds": metadata.get("cv_folds", 5),
+        "selection_metric": metadata.get("selection_metric", "f1_macro"),
+        "selected_model": metadata.get("selected_model_by_cv_macro_f1"),
+        "selected_cv_macro_f1": metadata.get(
+        "selected_model_best_cv_macro_f1"
+        ),
+        "production_model_overwritten": metadata.get(
+            "production_model_overwritten", False
+        ),
+        "warning": metadata.get("warning", ""),
+        "results": results
+    }
 
 @app.get("/model-performance")
 def get_model_performance():
@@ -231,8 +297,8 @@ def get_model_performance():
         "dataset_type": metadata.get("dataset_type", "unknown"),
         "selected_model": selected_model,
         "selection_metric": metadata.get(
-            "selection_metric",
-            "Macro F1 Score"
+        "selection_metric",
+        "Macro F1 Score",
         ),
 
         "metrics": {
@@ -244,6 +310,7 @@ def get_model_performance():
 
         "models": models,
         "confusion_matrix": confusion_matrix_data,
+        "hyperparameter_tuning": load_hyperparameter_tuning(model_dir),
 
         "cross_validation": {
             "summary": cv_summary,

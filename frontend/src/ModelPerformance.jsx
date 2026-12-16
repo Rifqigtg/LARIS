@@ -50,6 +50,32 @@ export default function ModelPerformance() {
   const selected = report?.metrics || {};
   const matrix = report?.confusion_matrix;
   const isDemo = report?.dataset_type === "synthetic_demo";
+  const tuning = report?.hyperparameter_tuning;
+const tuningResults = tuning?.results || [];
+
+const tuningComparisonData = useMemo(() => {
+  const modelNames = [
+    "Logistic Regression",
+    "Random Forest",
+    "Decision Tree"
+  ];
+
+  return modelNames.map((model) => {
+    const baseline = tuningResults.find(
+      (item) => item.model === model && item.version === "Baseline"
+    );
+
+    const tuned = tuningResults.find(
+      (item) => item.model === model && item.version === "Tuned"
+    );
+
+    return {
+      model,
+      Baseline: baseline ? baseline.f1_macro * 100 : 0,
+      Tuned: tuned ? tuned.f1_macro * 100 : 0
+    };
+  });
+}, [tuningResults]);
   const cvSummary = report?.cross_validation?.summary || [];
 const cvFolds = report?.cross_validation?.folds || [];
 
@@ -496,6 +522,140 @@ const cvChartData = selectedCvSummary.map((item) => ({
               <p className="model-no-matrix">Confusion matrix belum tersedia.</p>
             )}
           </section>
+{tuning?.available && (
+  <section className="hp-section">
+    <div className="hp-heading">
+      <span className="section-kicker">MODEL OPTIMIZATION</span>
+      <h3>Hyperparameter Tuning</h3>
+      <p>
+        Optimasi parameter menggunakan GridSearchCV
+        dengan Stratified 5-Fold Cross Validation.
+      </p>
+    </div>
+
+    <div className="hp-summary">
+      <div className="hp-card">
+        <span>Best Tuned Model</span>
+        <strong>{tuning.selected_model}</strong>
+      </div>
+
+      <div className="hp-card">
+        <span>Best CV Macro F1</span>
+        <strong>
+          {formatPercent(tuning.selected_cv_macro_f1)}
+        </strong>
+      </div>
+
+      <div className="hp-card">
+        <span>Optimization Method</span>
+        <strong>{tuning.tuning_method}</strong>
+      </div>
+
+      <div className="hp-card">
+        <span>Cross Validation</span>
+        <strong>{tuning.cv_folds}-Fold</strong>
+      </div>
+    </div>
+
+    <div className="hp-subheading">
+      <h4>Baseline vs Tuned Macro F1</h4>
+      <p>Perbandingan performa pada held-out test dataset.</p>
+    </div>
+
+    <div className="hp-chart">
+      <ResponsiveContainer width="100%" height="100%">
+        <BarChart data={tuningComparisonData}>
+          <CartesianGrid strokeDasharray="3 3" vertical={false} />
+          <XAxis dataKey="model" tick={{ fontSize: 10 }} />
+          <YAxis
+            domain={[0, 100]}
+            tickFormatter={(value) => `${value}%`}
+          />
+          <Tooltip
+            formatter={(value) => `${Number(value).toFixed(2)}%`}
+          />
+          <Legend />
+          <Bar
+            dataKey="Baseline"
+            fill="#a9a18f"
+            radius={[5, 5, 0, 0]}
+          />
+          <Bar
+            dataKey="Tuned"
+            fill="#71845b"
+            radius={[5, 5, 0, 0]}
+          />
+        </BarChart>
+      </ResponsiveContainer>
+    </div>
+
+    <div className="hp-subheading">
+      <h4>Detailed Tuning Results</h4>
+      <p>Perbandingan enam hasil eksperimen model.</p>
+    </div>
+
+    <div className="hp-table-wrap">
+      <table className="hp-table">
+        <thead>
+          <tr>
+            <th>Algorithm</th>
+            <th>Version</th>
+            <th>CV Macro F1</th>
+            <th>Accuracy</th>
+            <th>Precision</th>
+            <th>Recall</th>
+            <th>Test Macro F1</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {tuningResults.map((item, index) => (
+            <tr key={`${item.model}-${item.version}-${index}`}>
+              <td>{item.model}</td>
+              <td>
+                <span className={item.version === "Tuned" ? "hp-tuned" : "hp-baseline"}>
+                  {item.version}
+                </span>
+              </td>
+              <td>
+                {item.cv_macro_f1 == null
+                  ? "—"
+                  : formatPercent(item.cv_macro_f1)}
+              </td>
+              <td>{formatPercent(item.accuracy)}</td>
+              <td>{formatPercent(item.precision_macro)}</td>
+              <td>{formatPercent(item.recall_macro)}</td>
+              <td><strong>{formatPercent(item.f1_macro)}</strong></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div className="hp-parameters">
+      <h4>Best Parameters by Model</h4>
+
+      {tuningResults
+        .filter((item) => item.version === "Tuned")
+        .map((item) => (
+          <div className="hp-parameter-card" key={item.model}>
+            <strong>{item.model}</strong>
+            <pre>
+              {JSON.stringify(item.best_parameters, null, 2)}
+            </pre>
+          </div>
+        ))}
+    </div>
+
+    <div className="hp-note">
+      <ShieldCheck size={18} />
+      <p>
+        {tuning.warning}
+        {" "}Model produksi tidak diubah oleh eksperimen tuning ini.
+      </p>
+    </div>
+  </section>
+)}
 
           <section className="model-interpretation">
             <ShieldCheck size={19} />

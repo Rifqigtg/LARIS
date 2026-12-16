@@ -1,0 +1,7 @@
+model,version,cv_macro_f1,best_parameters,accuracy,precision_macro,recall_macro,f1_macro
+Logistic Regression,Baseline,,Existing project settings,1.0,1.0,1.0,1.0
+Logistic Regression,Tuned,0.9850383174175914,"{""classifier__alpha"": 0.01, ""classifier__class_weight"": null}",1.0,1.0,1.0,1.0
+Random Forest,Baseline,,Existing project settings,0.94,0.952075702075702,0.92992673992674,0.9394674002144914
+Random Forest,Tuned,0.8889488640392538,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 2, ""classifier__min_samples_split"": 5, ""classifier__n_estimators"": 100}",0.87,0.8742758142758144,0.8511355311355311,0.8610489510489512
+Decision Tree,Baseline,,Existing project settings,0.91,0.9331793433426826,0.8865934065934067,0.9020325951594563
+Decision Tree,Tuned,0.9355695708082952,"{""classifier__class_weight"": null, ""classifier__criterion"": ""gini"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 1, ""classifier__min_samples_split"": 2}",0.95,0.9526436781609195,0.9342857142857144,0.9413438735177866

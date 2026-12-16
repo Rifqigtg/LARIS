@@ -1,0 +1,32 @@
+{
+    "project": "LARIS",
+    "dataset_type": "synthetic_demo",
+    "optimization_metric": "Macro F1 Score",
+    "cross_validation": "Stratified 5-Fold",
+    "best_parameters_by_model": {
+        "Logistic Regression": {
+            "classifier__alpha": 0.01,
+            "classifier__class_weight": null
+        },
+        "Random Forest": {
+            "classifier__class_weight": "balanced",
+            "classifier__max_depth": null,
+            "classifier__min_samples_leaf": 2,
+            "classifier__min_samples_split": 5,
+            "classifier__n_estimators": 100
+        },
+        "Decision Tree": {
+            "classifier__class_weight": null,
+            "classifier__criterion": "gini",
+            "classifier__max_depth": null,
+            "classifier__min_samples_leaf": 1,
+            "classifier__min_samples_split": 2
+        }
+    },
+    "best_cv_macro_f1_by_model": {
+        "Logistic Regression": 0.9850383174175914,
+        "Random Forest": 0.8889488640392538,
+        "Decision Tree": 0.9355695708082952
+    },
+    "selected_model_by_cv_macro_f1": "Logistic Regression"
+}
